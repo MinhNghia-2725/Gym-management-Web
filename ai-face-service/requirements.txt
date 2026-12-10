@@ -1,0 +1,10 @@
+opencv-python
+mediapipe==0.10.35
+mysql-connector-python
+numpy
+flask
+
+python -m pip install opencv-python
+python -m pip install Flask
+python -m pip install mysql-connector-python
+python -m pip install mediapipe

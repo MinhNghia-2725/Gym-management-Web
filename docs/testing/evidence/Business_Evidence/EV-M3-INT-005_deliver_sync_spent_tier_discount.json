@@ -1,0 +1,19 @@
+{
+    "tc_id": "TC-M3-INT-005",
+    "order_id": 189,
+    "member_2_after_delivered": {
+        "total_spent": "5000000.00",
+        "tier_id": 2
+    },
+    "expected": {
+        "total_spent": 5000000,
+        "tier_id": 2,
+        "tier_name": "Bạc (5%)"
+    },
+    "product_detail_shows_new_tier_discount": true,
+    "note": "Restored product 1 stock_quantity (+1) after synthetic order delivery.",
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:45:59 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

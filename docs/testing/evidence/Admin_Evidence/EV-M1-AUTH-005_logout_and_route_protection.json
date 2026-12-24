@@ -1,0 +1,41 @@
+{
+    "tc_id": "TC-M1-AUTH-005",
+    "timestamp": "2026-12-24T05:01:00+01:00",
+    "logout_response": {
+        "status": 302,
+        "location": "login.php"
+    },
+    "post_logout_protected_pages": {
+        "/admin/dashboard.php": {
+            "status": 302,
+            "location": "../admin/login.php",
+            "redirected_to_login": true
+        },
+        "/admin/users.php": {
+            "status": 302,
+            "location": "../admin/login.php",
+            "redirected_to_login": true
+        },
+        "/admin/members.php": {
+            "status": 302,
+            "location": "../admin/login.php",
+            "redirected_to_login": true
+        },
+        "/admin/staff.php": {
+            "status": 302,
+            "location": "../admin/login.php",
+            "redirected_to_login": true
+        },
+        "/admin/trainers.php": {
+            "status": 302,
+            "location": "../admin/login.php",
+            "redirected_to_login": true
+        },
+        "/admin/roles.php": {
+            "status": 302,
+            "location": "../admin/login.php",
+            "redirected_to_login": true
+        }
+    },
+    "all_redirected_to_login": true
+}

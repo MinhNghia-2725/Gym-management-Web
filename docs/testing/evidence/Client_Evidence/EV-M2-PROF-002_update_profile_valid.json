@@ -1,0 +1,22 @@
+{
+    "tc_id": "TC-M2-PROF-002",
+    "api_code": 200,
+    "api_json": {
+        "success": true,
+        "message": "Cập nhật thông tin thành công!",
+        "avatar_url": "..\/assets\/uploads\/avatars\/avatar_73_1797830146.png"
+    },
+    "db_user": {
+        "phone": "0987654321",
+        "avatar": "assets\/uploads\/avatars\/avatar_73_1797830146.png"
+    },
+    "db_member": {
+        "full_name": "Nguyễn Văn Test",
+        "phone": "0987654321",
+        "height": "175.00",
+        "weight": "70.00"
+    },
+    "avatar_saved_in_mirror_uploads": true,
+    "reload_shows_updated_name": true,
+    "reload_shows_updated_phone": true
+}

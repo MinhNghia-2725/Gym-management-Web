@@ -1,0 +1,38 @@
+{
+    "tc_id": "TC-M1-DB-006",
+    "timestamp": "2026-12-24T04:56:29+01:00",
+    "mariadb_sql_mode": "NO_ZERO_IN_DATE,NO_ZERO_DATE,NO_ENGINE_SUBSTITUTION",
+    "tests": {
+        "duplicate_username": {
+            "rejected": true,
+            "sqlstate": "23000",
+            "error": "SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'admin2' for key 'username'"
+        },
+        "duplicate_email": {
+            "rejected": true,
+            "sqlstate": "23000",
+            "error": "SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'admin2@gmail.com' for key 'email'"
+        },
+        "invalid_fk_users_role_id_99999": {
+            "rejected": true,
+            "sqlstate": "23000",
+            "error": "SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`gym_management_test`.`users`, CONSTRAINT `users_ibfk_1` FOREIGN KEY (`role_id`) REFERENCES `roles` (`id`))"
+        },
+        "invalid_fk_members_users_id_99999": {
+            "rejected": true,
+            "sqlstate": "23000",
+            "error": "SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`gym_management_test`.`members`, CONSTRAINT `members_ibfk_1` FOREIGN KEY (`users_id`) REFERENCES `users` (`id`))"
+        },
+        "overlength_username_120": {
+            "rejected": false,
+            "truncated_to_len": 30,
+            "note": "Silent truncation under current sql_mode"
+        },
+        "unicode_vietnamese_roundtrip": {
+            "expected": "Nguyễn Thị Ánh Tuyết – Đặng Hoàng Phúc (Hội viên Ưu tú)",
+            "actual": "Nguyễn Thị Ánh Tuyết – Đặng Hoàng Phúc (Hội viên Ưu tú)",
+            "exact_match": true
+        }
+    },
+    "rollback_verified_clean": true
+}

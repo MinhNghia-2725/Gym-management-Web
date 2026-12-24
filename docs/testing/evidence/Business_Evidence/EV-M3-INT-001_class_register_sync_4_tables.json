@@ -1,0 +1,46 @@
+{
+    "tc_id": "TC-M3-INT-001",
+    "class_id": 15,
+    "response_json": {
+        "success": true,
+        "message": "Đăng ký lớp tập thành công, đã thêm vào giỏ hàng và lịch tập cá nhân."
+    },
+    "class_registrations": {
+        "id": 19,
+        "member_id": 71,
+        "class_id": 15,
+        "registered_at": "2026-12-23 21:46:26",
+        "status": "active"
+    },
+    "enrolled_count_after": 1,
+    "member_training_schedules": {
+        "id": 21,
+        "member_id": 71,
+        "trainer_id": 1,
+        "training_date": "2026-12-29 18:00:00",
+        "duration": 60,
+        "activity_type": "Yoga",
+        "intensity": "trung bình",
+        "calories_burned": 0,
+        "note": "Lịch tạo tự động từ lớp QA_TV3_INT_CLASS_A [CLASS_ID:15]",
+        "status": "dự kiến",
+        "created_at": "2026-12-23 21:46:26",
+        "updated_at": "2026-12-23 21:46:26"
+    },
+    "cart_items": {
+        "id": 249,
+        "cart_id": 167,
+        "item_type": "class",
+        "item_id": 15,
+        "quantity": 1,
+        "created_at": "2026-12-23 21:46:26"
+    },
+    "my_schedules_http": 200,
+    "my_schedules_has_class_name_or_tag": false,
+    "my_schedules_has_activity_type_yoga": true,
+    "my_schedules_note_column_rendered": false,
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:46:26 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

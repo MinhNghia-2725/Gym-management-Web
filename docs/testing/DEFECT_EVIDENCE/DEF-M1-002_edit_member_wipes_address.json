@@ -1,0 +1,19 @@
+{
+  "tc_id": "TC-M1-MEM-003",
+  "timestamp": "2026-12-24T05:02:05+01:00",
+  "address_before": "123 Đường Cách Mạng Tháng 8, Quận 3, TP.HCM",
+  "post_status": 200,
+  "alert_msg": "Cập nhật hội viên thành công! &times;",
+  "member_after_update": {
+    "id": 48,
+    "full_name": "QA Hoi Vien 01",
+    "address": null,
+    "height": "173.00",
+    "weight": "70.00",
+    "status": "active"
+  },
+  "address_wiped_to_null": true,
+  "defect_id": "DEF-M1-002",
+  "severity": "High",
+  "priority": "P2 - High"
+}

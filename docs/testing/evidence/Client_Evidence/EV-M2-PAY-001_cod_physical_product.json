@@ -1,0 +1,20 @@
+{
+    "tc_id": "TC-M2-PAY-001",
+    "checkout_shows_30k_ship": true,
+    "checkout_http": {
+        "code": 302,
+        "location": "invoice.php?order_id=158"
+    },
+    "db_order": {
+        "id": 158,
+        "payment_method": "cash",
+        "status": "pending",
+        "total_amount": 3731000,
+        "address_id": 59,
+        "note": "Giao giờ hành chính"
+    },
+    "expected_total": 3731000,
+    "cart_status": "checked_out",
+    "stock_before": 23,
+    "stock_after": 21
+}

@@ -1,0 +1,30 @@
+{
+    "tc_id": "TC-M2-CART-003",
+    "ui_has_readonly_inputs": true,
+    "update_pkg_3": {
+        "success": false,
+        "message": "Gói tập chỉ được mua một lần trong mỗi đơn. Bạn chỉ có thể xóa khỏi giỏ nếu không muốn mua."
+    },
+    "update_svc_3": {
+        "success": false,
+        "message": "Dịch vụ chỉ được mua một lần trong mỗi đơn. Bạn chỉ có thể xóa khỏi giỏ nếu không muốn mua."
+    },
+    "update_cls_3": {
+        "success": false,
+        "message": "Lớp tập chỉ được mua một lần trong mỗi đơn. Bạn chỉ có thể xóa khỏi giỏ nếu không muốn mua."
+    },
+    "db_quantities_after": [
+        {
+            "item_type": "package",
+            "quantity": 1
+        },
+        {
+            "item_type": "service",
+            "quantity": 1
+        },
+        {
+            "item_type": "class",
+            "quantity": 1
+        }
+    ]
+}

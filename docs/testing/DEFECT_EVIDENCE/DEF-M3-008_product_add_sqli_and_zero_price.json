@@ -1,0 +1,20 @@
+{
+    "tc_id": "TC-M3-PRD-003",
+    "check_product_name_json": {
+        "exists": true,
+        "message": "đã có sản phẩm trùng tên, vui lòng nhập tên khác"
+    },
+    "duplicate_insert_blocked": true,
+    "negative_price_blocked": true,
+    "zero_price_allowed_in_db": true,
+    "empty_name_redirect": "../products.php",
+    "single_quote_name_inserted": false,
+    "single_quote_php_errors": [
+        "Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'N', '', 'product_1798037088_3998.png', 'hộp', 0, 500000, 'active')' at line 1 in C:\\xampp\\tmp\\gym_tv3_mirror\\admin\\process\\product_add.php:127"
+    ],
+    "single_quote_body_snippet": "Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'N', '', 'product_1798037088_3998.png', 'hộp', 0, 500000, 'active')' at line 1 in C:\\xampp\\tmp\\gym_tv3_mirror\\admin\\pro",
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:44:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

@@ -1,0 +1,19 @@
+{
+    "tc_id": "TC-M3-SRV-004",
+    "active_service": {
+        "id": 13,
+        "status_after_delete": "không hoạt động",
+        "flash": "[warning] Dịch vụ đã có người mua nên không thể xóa hẳn, đã chuyển trạng thái thành \"không hoạt động\"."
+    },
+    "used_history_service": {
+        "id": 14,
+        "service_rows_remaining": 0,
+        "member_services_history_remaining": 0,
+        "history_wiped_by_cascade": true,
+        "flash": "[success] Xóa dịch vụ thành công!"
+    },
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:44:38 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

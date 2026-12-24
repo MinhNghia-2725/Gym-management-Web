@@ -1,0 +1,8 @@
+{
+    "tc_id": "TC-M2-ORD-005",
+    "review_not_delivered_location": "order-history.php?review_error=1",
+    "review_rating_0_location": "order-history.php?review_error=1",
+    "review_rating_6_location": "order-history.php?review_error=1",
+    "review_valid_delivered_location": "order-history.php?review_success=1",
+    "note": "Product rating\/review restored after check. Overwrite behavior left to TV3 TC-M3-INT-007."
+}

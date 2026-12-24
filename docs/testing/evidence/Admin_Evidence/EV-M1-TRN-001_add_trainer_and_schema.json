@@ -1,0 +1,38 @@
+{
+    "tc_id": "TC-M1-TRN-001",
+    "timestamp": "2026-12-24T05:02:11+01:00",
+    "trainers_columns_before_page_load": [
+        "id",
+        "full_name",
+        "img",
+        "type",
+        "specialization",
+        "experience",
+        "phone",
+        "status"
+    ],
+    "trainers_columns_after_page_load": [
+        "id",
+        "full_name",
+        "img",
+        "type",
+        "specialization",
+        "experience",
+        "phone",
+        "status"
+    ],
+    "has_users_id_column": false,
+    "post_status": 302,
+    "post_location": "trainers.php",
+    "flash_msg": "&times; Thêm HLV thành công!",
+    "db_trainer_created": {
+        "id": 16,
+        "full_name": "QA HLV Test 01",
+        "img": null,
+        "type": "Nội bộ",
+        "specialization": "Yoga &amp; Pilates",
+        "experience": "3 năm",
+        "phone": "0904445566",
+        "status": "hoạt động"
+    }
+}

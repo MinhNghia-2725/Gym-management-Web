@@ -1,0 +1,426 @@
+{
+  "tc_id": "TC-M1-DB-003",
+  "timestamp": "2026-12-24T04:56:29+01:00",
+  "declared_fk_count": 48,
+  "declared_fks": [
+    {
+      "TABLE_NAME": "addresses",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "addresses_ibfk_1",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "bmi_measurements",
+      "COLUMN_NAME": "device_id",
+      "CONSTRAINT_NAME": "fk_bmi_device",
+      "REFERENCED_TABLE_NAME": "bmi_devices",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "bmi_measurements",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "fk_bmi_member",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "carts",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "carts_ibfk_1",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "cart_items",
+      "COLUMN_NAME": "cart_id",
+      "CONSTRAINT_NAME": "cart_items_ibfk_1",
+      "REFERENCED_TABLE_NAME": "carts",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "class_registrations",
+      "COLUMN_NAME": "class_id",
+      "CONSTRAINT_NAME": "fk_reg_class",
+      "REFERENCED_TABLE_NAME": "class_schedules",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "class_registrations",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "fk_reg_member",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "class_schedules",
+      "COLUMN_NAME": "trainer_id",
+      "CONSTRAINT_NAME": "fk_class_trainer",
+      "REFERENCED_TABLE_NAME": "trainers",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "equipment_maintenance",
+      "COLUMN_NAME": "equipment_id",
+      "CONSTRAINT_NAME": "fk_equipment_maintenance_equipment",
+      "REFERENCED_TABLE_NAME": "equipment",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "face_checkin_logs",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "fk_face_checkin_member",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "feedback",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "fk_feedback_member",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "feedback",
+      "COLUMN_NAME": "responded_by",
+      "CONSTRAINT_NAME": "fk_feedback_responded_by",
+      "REFERENCED_TABLE_NAME": "users",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "import_details",
+      "COLUMN_NAME": "equipment_id",
+      "CONSTRAINT_NAME": "fk_detail_equipment",
+      "REFERENCED_TABLE_NAME": "equipment",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "import_details",
+      "COLUMN_NAME": "import_id",
+      "CONSTRAINT_NAME": "fk_detail_import",
+      "REFERENCED_TABLE_NAME": "import_slips",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "import_details",
+      "COLUMN_NAME": "product_id",
+      "CONSTRAINT_NAME": "fk_detail_product",
+      "REFERENCED_TABLE_NAME": "products",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "import_slips",
+      "COLUMN_NAME": "staff_id",
+      "CONSTRAINT_NAME": "fk_import_staff",
+      "REFERENCED_TABLE_NAME": "staff",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "import_slips",
+      "COLUMN_NAME": "supplier_id",
+      "CONSTRAINT_NAME": "fk_import_supplier",
+      "REFERENCED_TABLE_NAME": "suppliers",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "members",
+      "COLUMN_NAME": "tier_id",
+      "CONSTRAINT_NAME": "fk_members_tier",
+      "REFERENCED_TABLE_NAME": "member_tiers",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "members",
+      "COLUMN_NAME": "users_id",
+      "CONSTRAINT_NAME": "members_ibfk_1",
+      "REFERENCED_TABLE_NAME": "users",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "member_nutrition_plans",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "member_nutrition_plans_ibfk_1",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "member_nutrition_plans",
+      "COLUMN_NAME": "nutrition_plan_id",
+      "CONSTRAINT_NAME": "member_nutrition_plans_ibfk_2",
+      "REFERENCED_TABLE_NAME": "nutrition_plans",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "member_packages",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "member_packages_ibfk_1",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "member_packages",
+      "COLUMN_NAME": "package_id",
+      "CONSTRAINT_NAME": "member_packages_ibfk_2",
+      "REFERENCED_TABLE_NAME": "membership_packages",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "member_services",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "member_services_ibfk_1",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "member_services",
+      "COLUMN_NAME": "service_id",
+      "CONSTRAINT_NAME": "member_services_ibfk_2",
+      "REFERENCED_TABLE_NAME": "services",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "member_training_schedules",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "fk_mts_member",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "member_training_schedules",
+      "COLUMN_NAME": "trainer_id",
+      "CONSTRAINT_NAME": "fk_mts_trainer",
+      "REFERENCED_TABLE_NAME": "trainers",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "notifications",
+      "COLUMN_NAME": "user_id",
+      "CONSTRAINT_NAME": "fk_notifications_user",
+      "REFERENCED_TABLE_NAME": "users",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "nutrition_plan_items",
+      "COLUMN_NAME": "item_id",
+      "CONSTRAINT_NAME": "fk_plan_item_item",
+      "REFERENCED_TABLE_NAME": "nutrition_items",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "nutrition_plan_items",
+      "COLUMN_NAME": "nutrition_plan_id",
+      "CONSTRAINT_NAME": "fk_plan_item_plan",
+      "REFERENCED_TABLE_NAME": "nutrition_plans",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "orders",
+      "COLUMN_NAME": "address_id",
+      "CONSTRAINT_NAME": "orders_ibfk_2",
+      "REFERENCED_TABLE_NAME": "addresses",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "orders",
+      "COLUMN_NAME": "confirmed_by",
+      "CONSTRAINT_NAME": "fk_orders_confirmed_by",
+      "REFERENCED_TABLE_NAME": "users",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "orders",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "orders_ibfk_1",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "order_items",
+      "COLUMN_NAME": "order_id",
+      "CONSTRAINT_NAME": "order_items_ibfk_1",
+      "REFERENCED_TABLE_NAME": "orders",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "products",
+      "COLUMN_NAME": "category_id",
+      "CONSTRAINT_NAME": "fk_product_category",
+      "REFERENCED_TABLE_NAME": "categories",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "promotion_usage",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "promotion_usage_ibfk_1",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "promotion_usage",
+      "COLUMN_NAME": "promotion_id",
+      "CONSTRAINT_NAME": "promotion_usage_ibfk_2",
+      "REFERENCED_TABLE_NAME": "tier_promotions",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "reports",
+      "COLUMN_NAME": "created_by",
+      "CONSTRAINT_NAME": "reports_ibfk_1",
+      "REFERENCED_TABLE_NAME": "users",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "role_action_permissions",
+      "COLUMN_NAME": "role_id",
+      "CONSTRAINT_NAME": "fk_role_action_permissions_role",
+      "REFERENCED_TABLE_NAME": "roles",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "role_permissions",
+      "COLUMN_NAME": "permission_id",
+      "CONSTRAINT_NAME": "fk_role_permissions_permission",
+      "REFERENCED_TABLE_NAME": "permission",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "role_permissions",
+      "COLUMN_NAME": "role_id",
+      "CONSTRAINT_NAME": "fk_role_permissions_role",
+      "REFERENCED_TABLE_NAME": "roles",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "staff",
+      "COLUMN_NAME": "department_id",
+      "CONSTRAINT_NAME": "staff_ibfk_2",
+      "REFERENCED_TABLE_NAME": "departments",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "staff",
+      "COLUMN_NAME": "users_id",
+      "CONSTRAINT_NAME": "staff_ibfk_1",
+      "REFERENCED_TABLE_NAME": "users",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "tier_promotions",
+      "COLUMN_NAME": "tier_id",
+      "CONSTRAINT_NAME": "tier_promotions_ibfk_1",
+      "REFERENCED_TABLE_NAME": "member_tiers",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "training_schedules",
+      "COLUMN_NAME": "member_id",
+      "CONSTRAINT_NAME": "training_schedules_ibfk_1",
+      "REFERENCED_TABLE_NAME": "members",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "training_schedules",
+      "COLUMN_NAME": "trainer_id",
+      "CONSTRAINT_NAME": "training_schedules_ibfk_2",
+      "REFERENCED_TABLE_NAME": "trainers",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "role_id",
+      "CONSTRAINT_NAME": "users_ibfk_1",
+      "REFERENCED_TABLE_NAME": "roles",
+      "REFERENCED_COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "user_permissions",
+      "COLUMN_NAME": "user_id",
+      "CONSTRAINT_NAME": "fk_user_permissions_user",
+      "REFERENCED_TABLE_NAME": "users",
+      "REFERENCED_COLUMN_NAME": "id"
+    }
+  ],
+  "users_role_id_has_fk": true,
+  "total_orphan_records": 3,
+  "orphan_checks": {
+    "users.role_id -> roles.id": {
+      "count": 3,
+      "rows": [
+        {
+          "id": 1,
+          "username": "truongtrungkien",
+          "role_id": 3
+        },
+        {
+          "id": 2,
+          "username": "nguyentuonghuy",
+          "role_id": 3
+        },
+        {
+          "id": 3,
+          "username": "nguyennguyenbao",
+          "role_id": 3
+        }
+      ]
+    },
+    "members.users_id -> users.id": {
+      "count": 0,
+      "rows": []
+    },
+    "members.tier_id -> member_tiers.id": {
+      "count": 0,
+      "rows": []
+    },
+    "staff.users_id -> users.id": {
+      "count": 0,
+      "rows": []
+    },
+    "staff.department_id -> departments.id": {
+      "count": 0,
+      "rows": []
+    },
+    "orders.member_id -> members.id": {
+      "count": 0,
+      "rows": []
+    },
+    "order_items.order_id -> orders.id": {
+      "count": 0,
+      "rows": []
+    },
+    "training_schedules.member_id -> members.id": {
+      "count": 0,
+      "rows": []
+    },
+    "training_schedules.trainer_id -> trainers.id": {
+      "count": 0,
+      "rows": []
+    },
+    "class_schedules.trainer_id -> trainers.id": {
+      "count": 0,
+      "rows": []
+    },
+    "class_registrations.member_id -> members.id": {
+      "count": 0,
+      "rows": []
+    },
+    "class_registrations.class_id -> class_schedules.id": {
+      "count": 0,
+      "rows": []
+    },
+    "role_action_permissions.role_id -> roles.id": {
+      "count": 0,
+      "rows": []
+    },
+    "role_permissions.role_id -> roles.id": {
+      "count": 0,
+      "rows": []
+    },
+    "role_permissions.permission_id -> permission.id": {
+      "count": 0,
+      "rows": []
+    }
+  },
+  "defect_id": "DEF-M1-010",
+  "severity": "High",
+  "priority": "P1 - Urgent"
+}

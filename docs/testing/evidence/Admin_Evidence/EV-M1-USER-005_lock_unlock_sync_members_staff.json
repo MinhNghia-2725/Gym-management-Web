@@ -1,0 +1,20 @@
+{
+    "tc_id": "TC-M1-USER-005",
+    "timestamp": "2026-12-24T05:02:05+01:00",
+    "after_lock": {
+        "member_user_status": "locked",
+        "member_profile_status": "inactive",
+        "staff_user_status": "locked",
+        "staff_profile_status": "inactive"
+    },
+    "login_attempts_while_locked": {
+        "admin_login_status": 200,
+        "admin_login_blocked_msg": true,
+        "client_login_status": 200,
+        "client_login_body": "{\"success\":false,\"message\":\"T\\u00e0i kho\\u1ea3n c\\u1ee7a b\\u1ea1n \\u0111\\u00e3 b\\u1ecb kh\\u00f3a ho\\u1eb7c ch\\u01b0a k\\u00edch ho\\u1ea1t!\"}"
+    },
+    "after_unlock": {
+        "member_user_status": "active",
+        "staff_user_status": "active"
+    }
+}

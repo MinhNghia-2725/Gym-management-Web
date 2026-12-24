@@ -1,0 +1,22 @@
+{
+  "tc_id": "TC-M1-RBAC-006",
+  "timestamp": "2026-12-24T05:01:01+01:00",
+  "test_user": {
+    "id": 81,
+    "username": "qa_m1_locktest"
+  },
+  "pre_lock_users_get_status": 200,
+  "db_locked_status_applied": "locked",
+  "post_to_user_management_after_lock": {
+    "status": 302,
+    "location": "../users.php",
+    "ghost_user_created_in_db": true
+  },
+  "get_users_php_after_lock_with_auth_php": {
+    "status": 302,
+    "location": "../admin/login.php?locked=1"
+  },
+  "defect_id": "DEF-M1-007",
+  "severity": "Critical",
+  "priority": "P1 - Urgent"
+}

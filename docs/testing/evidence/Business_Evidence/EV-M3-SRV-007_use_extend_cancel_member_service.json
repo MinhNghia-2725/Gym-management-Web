@@ -1,0 +1,24 @@
+{
+    "tc_id": "TC-M3-SRV-007",
+    "extend_test": {
+        "requested_end_date": "2027-01-22",
+        "after": {
+            "end_date": "2027-01-22",
+            "status": "còn hiệu lực"
+        },
+        "flash": "[success] Cập nhật ngày kết thúc thành công."
+    },
+    "use_test": {
+        "after_status": "đã dùng",
+        "flash": "[success] Cập nhật ngày kết thúc thành công."
+    },
+    "cancel_test": {
+        "id": 34,
+        "after_status": "bị hủy",
+        "flash": "[success] Đã hủy dịch vụ thành công."
+    },
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:38 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

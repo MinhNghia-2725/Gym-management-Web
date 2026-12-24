@@ -1,0 +1,10 @@
+{
+    "tc_id": "TC-M2-PAY-010",
+    "status": "Blocked",
+    "payment_method_radios_in_checkout": [
+        "cash",
+        "bank_transfer"
+    ],
+    "has_vnpay_momo_in_checkout": false,
+    "reason": "Chưa triển khai cổng thanh toán trực tuyến VNPAY\/MOMO trong mã nguồn; chỉ hỗ trợ cash và bank_transfer."
+}

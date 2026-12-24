@@ -1,0 +1,17 @@
+{
+    "tc_id": "TC-M3-INT-006",
+    "order": {
+        "id": 189,
+        "total_amount": "5000000.00",
+        "status": "delivered"
+    },
+    "expected_formatted_total": "5.000.000",
+    "export_slips_ok": true,
+    "order_items_ok": true,
+    "export_slip_print_ok": true,
+    "php_errors": [],
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:46:00 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

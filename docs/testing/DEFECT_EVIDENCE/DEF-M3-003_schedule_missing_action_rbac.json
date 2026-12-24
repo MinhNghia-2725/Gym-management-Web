@@ -1,0 +1,16 @@
+{
+    "tc_id": "TC-M3-SCH-012",
+    "member_my_schedules_http": 200,
+    "member_sees_pt_booking": true,
+    "member_page_php_errors": [],
+    "view_only_user_add_http": 302,
+    "view_only_user_add_location": "training-schedules.php",
+    "unauthorized_add_inserted": 1,
+    "view_only_user_del_http": 302,
+    "view_only_user_del_location": "training-schedules.php",
+    "unauthorized_delete_removed_row": true,
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:41:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

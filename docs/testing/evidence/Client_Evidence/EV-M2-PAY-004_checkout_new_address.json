@@ -1,0 +1,15 @@
+{
+    "tc_id": "TC-M2-PAY-004",
+    "missing_city_blocked": true,
+    "valid_new_addr_location": "invoice.php?order_id=161",
+    "db_order": {
+        "id": 161,
+        "address_id": 61
+    },
+    "db_new_address": {
+        "id": 61,
+        "full_address": "77 Đường Mới",
+        "district": "Quận 3",
+        "city": "TP. HCM"
+    }
+}

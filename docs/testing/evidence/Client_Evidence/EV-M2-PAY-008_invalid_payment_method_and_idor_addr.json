@@ -1,0 +1,21 @@
+{
+    "tc_id": "TC-M2-PAY-008",
+    "other_user_address_response": "alert('Lỗi đặt hàng: Địa chỉ giao hàng đã chọn không hợp lệ.'); window.location.href='cart.php';",
+    "orders_after_other_user_addr": 0,
+    "payment_method_online_location": "invoice.php?order_id=164",
+    "payment_method_online_body": "",
+    "payment_method_hack_location": "invoice.php?order_id=165",
+    "payment_method_hack_body": "",
+    "orders_inserted_in_db": [
+        {
+            "id": 164,
+            "payment_method": "online",
+            "status": "pending"
+        },
+        {
+            "id": 165,
+            "payment_method": "",
+            "status": "pending"
+        }
+    ]
+}

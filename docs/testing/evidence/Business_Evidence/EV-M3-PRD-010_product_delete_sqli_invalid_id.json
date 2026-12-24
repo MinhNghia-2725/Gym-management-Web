@@ -1,0 +1,23 @@
+{
+    "tc_id": "TC-M3-PRD-010",
+    "id_abc": {
+        "status": 200,
+        "php_errors": [
+            "Uncaught mysqli_sql_exception: Unknown column 'abc' in 'where clause' in C:\\xampp\\tmp\\gym_tv3_mirror\\admin\\process\\product_delete.php:12",
+            "Unknown column 'abc'"
+        ],
+        "body_snippet": "Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'abc' in 'where clause' in C:\\xampp\\tmp\\gym_tv3_mirror\\admin\\process\\product_delete.php:12\nStack trace:\n#0 C:\\xampp\\tmp\\gym_tv3_mirror\\admin\\process\\product_delete.php(12): mysqli-&gt;query('SELECT name FRO...')\n#1 {main}\n  thrown in C:\\xam"
+    },
+    "id_0": {
+        "status": 200,
+        "php_errors": []
+    },
+    "id_999999": {
+        "status": 200,
+        "php_errors": []
+    },
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:44:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

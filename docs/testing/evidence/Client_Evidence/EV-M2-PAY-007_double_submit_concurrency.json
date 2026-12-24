@@ -1,0 +1,17 @@
+{
+    "tc_id": "TC-M2-PAY-007",
+    "parallel_responses": [
+        {
+            "code": 302,
+            "snippet": "HTTP\/1.1 302 Found\r\nHost: 127.0.0.1:8088\r\nDate: Mon, 21 Dec 2026 05:25:32 GMT\r\nConnection: close\r\nX-Powered-By: PHP\/8.2.12\r\nExpires: Thu, 19 Nov 1981 08:52:00 GMT\r\nCache-Control: no-store, no-cache, must-revalidate\r\nPragma: no-cache\r\nLocation: invoice.php?orde"
+        },
+        {
+            "code": 200,
+            "snippet": "HTTP\/1.1 200 OK\r\nHost: 127.0.0.1:8088\r\nDate: Mon, 21 Dec 2026 05:25:32 GMT\r\nConnection: close\r\nX-Powered-By: PHP\/8.2.12\r\nExpires: Thu, 19 Nov 1981 08:52:00 GMT\r\nCache-Control: no-store, no-cache, must-revalidate\r\nPragma: no-cache\r\nContent-type: text\/html; char"
+        }
+    ],
+    "orders_created_count": 1,
+    "stock_before": 23,
+    "stock_after": 22,
+    "stock_deducted": 1
+}

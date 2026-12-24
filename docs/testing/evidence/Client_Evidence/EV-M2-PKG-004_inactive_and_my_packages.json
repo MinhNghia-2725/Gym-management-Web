@@ -1,0 +1,16 @@
+{
+    "tc_id": "TC-M2-PKG-004",
+    "inactive_pkg_api": {
+        "success": false,
+        "message": "Gói tập không tồn tại."
+    },
+    "nonexistent_pkg_api": {
+        "success": false,
+        "message": "Gói tập không tồn tại."
+    },
+    "my_packages_http": 200,
+    "has_status_filter": true,
+    "shows_active_expired_cancelled": true,
+    "shows_days_remaining": true,
+    "php_error": null
+}

@@ -1,0 +1,11 @@
+{
+    "tc_id": "TC-M3-SCH-008",
+    "member_date_filter_works": true,
+    "has_status_filter_in_get_form": true,
+    "has_keyword_filter_in_get_form": false,
+    "status_query_param_filters_completed_out": false,
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:41:47 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

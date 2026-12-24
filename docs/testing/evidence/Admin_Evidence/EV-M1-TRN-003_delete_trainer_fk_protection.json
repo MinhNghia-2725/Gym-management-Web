@@ -1,0 +1,16 @@
+{
+    "tc_id": "TC-M1-TRN-003",
+    "timestamp": "2026-12-24T05:02:11+01:00",
+    "delete_unreferenced_trainer_A": {
+        "trainer_id": 16,
+        "post_status": 302,
+        "flash": "&times; Xóa HLV thành công!",
+        "still_exists_in_db": false
+    },
+    "delete_referenced_trainer_B": {
+        "trainer_id": 17,
+        "post_status": 302,
+        "flash": "&times; Không thể xóa HLV đã hoặc đang có lịch PT.",
+        "still_exists_in_db": true
+    }
+}

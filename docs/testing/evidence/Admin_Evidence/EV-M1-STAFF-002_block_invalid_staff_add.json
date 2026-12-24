@@ -1,0 +1,18 @@
+{
+    "tc_id": "TC-M1-STAFF-002",
+    "timestamp": "2026-12-24T05:02:11+01:00",
+    "member_role_user": {
+        "status": 200,
+        "alert": "Role không hợp lệ."
+    },
+    "already_member_user": {
+        "status": 200,
+        "alert": "Role không hợp lệ."
+    },
+    "already_staff_user": {
+        "status": 200,
+        "alert": "Tài khoản đã được gán vai trò."
+    },
+    "staff_count_before": 14,
+    "staff_count_after": 14
+}

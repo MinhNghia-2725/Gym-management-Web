@@ -1,0 +1,23 @@
+{
+    "tc_id": "TC-M1-TRN-004",
+    "timestamp": "2026-12-24T05:02:11+01:00",
+    "filter_name": {
+        "status": 200,
+        "found_C": true,
+        "php_err": false
+    },
+    "filter_type_tudo": {
+        "status": 200,
+        "found_C": true,
+        "excludes_B": true
+    },
+    "filter_phone": {
+        "status": 200,
+        "found_C": true
+    },
+    "filter_status_nghiviec": {
+        "status": 200,
+        "found_C": true,
+        "excludes_B": true
+    }
+}

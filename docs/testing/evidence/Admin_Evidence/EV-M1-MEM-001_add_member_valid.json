@@ -1,0 +1,22 @@
+{
+    "tc_id": "TC-M1-MEM-001",
+    "timestamp": "2026-12-24T05:02:05+01:00",
+    "post_status": 200,
+    "alert_msg": "Thêm hội viên thành công! &times;",
+    "db_member": {
+        "id": 48,
+        "users_id": 96,
+        "full_name": "QA Hoi Vien 01",
+        "phone": "0902223344",
+        "address": null,
+        "join_date": "2026-12-24",
+        "status": "active",
+        "face_consent": 0,
+        "face_consent_at": null,
+        "face_consent_source": null,
+        "height": "172.00",
+        "weight": "68.00",
+        "tier_id": 1,
+        "total_spent": "0.00"
+    }
+}

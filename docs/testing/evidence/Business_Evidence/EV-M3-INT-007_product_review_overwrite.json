@@ -1,0 +1,27 @@
+{
+    "tc_id": "TC-M3-INT-007",
+    "product_id": 34,
+    "has_product_reviews_table": false,
+    "after_user1": {
+        "redirect": "order-history.php?review_success=1",
+        "db": {
+            "rating": "5.0",
+            "review": "{\"author\":\"QA TV3 Member One\",\"content\":\"QA_TV3_REVIEW_FROM_USER_1\"}"
+        },
+        "visible_on_product_detail": true
+    },
+    "after_user2": {
+        "redirect": "order-history.php?review_success=1",
+        "db": {
+            "rating": "4.0",
+            "review": "{\"author\":\"QA TV3 Member Two\",\"content\":\"QA_TV3_REVIEW_FROM_USER_2\"}"
+        },
+        "user1_still_visible": false,
+        "user2_visible": true
+    },
+    "user2_overwrote_user1": true,
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:46:26 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

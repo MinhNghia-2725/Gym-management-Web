@@ -1,0 +1,38 @@
+{
+    "tc_id": "TC-M2-CART-002",
+    "stock_N": 23,
+    "set_2": {
+        "success": true,
+        "message": "Đã cập nhật giỏ hàng!",
+        "cart_total": 3851000,
+        "item_subtotal": 3701000,
+        "new_quantity": 2
+    },
+    "set_N": {
+        "success": true,
+        "message": "Đã cập nhật giỏ hàng!",
+        "cart_total": 42711500,
+        "item_subtotal": 42561500,
+        "new_quantity": 23
+    },
+    "set_N_plus_1": {
+        "success": false,
+        "message": "Vượt quá hàng tồn kho (Chỉ còn 23 sản phẩm)!"
+    },
+    "set_0": {
+        "success": true,
+        "message": "Đã cập nhật giỏ hàng!",
+        "cart_total": 150000,
+        "item_subtotal": 0,
+        "new_quantity": 0
+    },
+    "exists_after_0": false,
+    "set_neg_1": {
+        "success": true,
+        "message": "Đã cập nhật giỏ hàng!",
+        "cart_total": 150000,
+        "item_subtotal": 0,
+        "new_quantity": -1
+    },
+    "exists_after_neg_1": false
+}

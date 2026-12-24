@@ -1,0 +1,18 @@
+{
+    "tc_id": "TC-M2-PAY-009",
+    "tier": {
+        "id": 2,
+        "name": "Bạc",
+        "base_discount": "5.00"
+    },
+    "product_orig_price": 1850500,
+    "expected_single_base_discount_plus_10pct_promo_plus_30k_ship": 1612177,
+    "actual_db_order_total_amount": 1533068,
+    "diff_vs_expected_single_discount": -79109,
+    "cart_summary": "Giá gốc: 1.757.975đ Giảm giá hạng Bạc (5%) -87.899đ Ưu đãi: QA P9 10pct -167.008đ Tổng cộng: 1.503.068đ Tiến hành thanh toán",
+    "checkout_summary": "",
+    "order_detail_summary": "Tạm tính: 1.924.983đ Giảm giá theo hạng: -92.525đ Giảm giá theo phiếu sử dụng: -167.008đ Số tiền đã giảm: -259.533đ Phí vận chuyển: 30.000đ Tổng cộng: 1.533.068đ",
+    "invoice_total_text": "Tổng cộng: 1.533.068đ",
+    "stock_before": 23,
+    "stock_after_pending": 22
+}

@@ -1,0 +1,14 @@
+{
+    "tc_id": "TC-M2-PAY-005",
+    "no_image_body": "alert('Lỗi đặt hàng: Vui lòng upload ảnh biên lai thanh toán.'); window.location.href='cart.php';",
+    "bad_ext_body": "alert('Lỗi đặt hàng: Chỉ chấp nhận file ảnh JPG, JPEG, PNG, WEBP.'); window.location.href='cart.php';",
+    "empty_code_body": "alert('Lỗi đặt hàng: Nội dung chuyển khoản không được để trống.'); window.location.href='cart.php';",
+    "orders_delta_normal_3_cases": 0,
+    "cart_still_active": true,
+    "stock_unchanged": true,
+    "spoofed_mime_php_upload_accepted": true,
+    "spoofed_order": {
+        "id": 162,
+        "proof_img": "order_1797830732_6b28b84c0d08c.php"
+    }
+}

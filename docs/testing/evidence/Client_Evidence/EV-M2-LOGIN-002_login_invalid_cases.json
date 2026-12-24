@@ -1,0 +1,28 @@
+{
+    "tc_id": "TC-M2-LOGIN-002",
+    "wrong_password": {
+        "code": 200,
+        "json": {
+            "success": false,
+            "message": "Tài khoản hoặc mật khẩu không chính xác!"
+        }
+    },
+    "nonexistent_user": {
+        "code": 200,
+        "json": {
+            "success": false,
+            "message": "Tài khoản hoặc mật khẩu không chính xác!"
+        }
+    },
+    "empty_inputs": {
+        "code": 200,
+        "json": {
+            "success": false,
+            "message": "Vui lòng nhập tên đăng nhập và mật khẩu!"
+        }
+    },
+    "profile_still_blocked": {
+        "code": 302,
+        "location": "login.php"
+    }
+}

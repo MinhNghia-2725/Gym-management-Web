@@ -1,0 +1,21 @@
+{
+    "tc_id": "TC-M3-SRV-001",
+    "valid_created": {
+        "id": 10,
+        "name": "QA_TV3_SRV_VIP",
+        "img": null,
+        "type": "thư giãn",
+        "price": "150000.00",
+        "description": "QA desc",
+        "status": "hoạt động"
+    },
+    "empty_name_accepted_in_db": true,
+    "negative_price_accepted_in_db": {
+        "id": 12,
+        "price": "-50000.00"
+    },
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:44:38 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

@@ -1,0 +1,37 @@
+{
+    "tc_id": "TC-M1-RBAC-004",
+    "timestamp": "2026-12-24T05:01:01+01:00",
+    "role": "QA_M1_ROLE_TRN (MANAGE_TRAINERS view only)",
+    "pages": {
+        "/admin/trainers.php": {
+            "status": 200,
+            "denied": false,
+            "has_php_error": false
+        },
+        "/admin/classes.php": {
+            "status": 200,
+            "denied": false,
+            "has_php_error": false
+        },
+        "/admin/training-schedules.php": {
+            "status": 200,
+            "denied": false,
+            "has_php_error": false
+        },
+        "/admin/users.php": {
+            "status": 200,
+            "denied": true,
+            "has_php_error": false
+        },
+        "/admin/staff.php": {
+            "status": 200,
+            "denied": true,
+            "has_php_error": false
+        },
+        "/admin/members.php": {
+            "status": 200,
+            "denied": true,
+            "has_php_error": false
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "tc_id": "TC-M1-RBAC-008",
+    "timestamp": "2026-12-24T05:01:02+01:00",
+    "get_permissions_php": {
+        "status": 302,
+        "location": "users.php"
+    },
+    "post_update_permission_php": {
+        "status": 302,
+        "location": "../users.php",
+        "has_php_error": false,
+        "body_snippet": ""
+    },
+    "db_table_existence": {
+        "permission": true,
+        "permissions": false,
+        "role_permissions": true,
+        "role_permission": false,
+        "role_permisson": false
+    },
+    "note": "update_permission.php checks for non-existent tables permissions/role_permission/role_permisson (real tables are permission & role_permissions), fails gracefully with redirect to ../users.php and sets $_SESSION[flash_message] which users.php does not even display."
+}

@@ -1,0 +1,20 @@
+{
+    "tc_id": "TC-M3-INT-008",
+    "face_profiles_in_sql_dump": false,
+    "face_profiles_in_mariadb_test": true,
+    "face_profiles_row_count": 0,
+    "url_contracts": {
+        "api/face/enroll.php": "getenv('FACE_SERVICE_BASE_URL') ?: 'http://127.0.0.1:8000'",
+        "api/face/verify.php": "getenv('FACE_SERVICE_BASE_URL') ?: 'http://127.0.0.1:8000'",
+        "admin/face-manage.php": "http://localhost:8000/unenroll",
+        "admin/members.php": "http://localhost:8000/unenroll"
+    },
+    "url_inconsistent_hardcoded_localhost": true,
+    "ai_service_env_exists": false,
+    "ai_service_venv_exists": true,
+    "note": "TV1 verifies full schema dump diff in TC-M1-DB-001; TV3 verifies AI URL contract & face_profiles presence.",
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:46:00 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

@@ -1,0 +1,7 @@
+{
+    "tc_id": "TC-M2-PAY-006",
+    "empty_cart_redirects_products": true,
+    "low_stock_msg": "alert('Lỗi đặt hàng: Sản phẩm \\'Whey Gold Standard 5lbs\\' chỉ còn 2 cái. Vui lòng giảm số lượng.'); window.location.href='cart.php';",
+    "orders_created": 0,
+    "stock_preserved_at_2": true
+}

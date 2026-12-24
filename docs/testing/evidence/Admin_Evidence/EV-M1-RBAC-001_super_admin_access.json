@@ -1,0 +1,48 @@
+{
+    "tc_id": "TC-M1-RBAC-001",
+    "timestamp": "2026-12-24T05:01:01+01:00",
+    "admin_user": {
+        "username": "qa_m1_admin",
+        "role_id": 4,
+        "role_name": "Quản trị viên"
+    },
+    "pages": {
+        "/admin/users.php": {
+            "status": 200,
+            "location": null,
+            "denied": false,
+            "has_php_error": false
+        },
+        "/admin/members.php": {
+            "status": 200,
+            "location": null,
+            "denied": false,
+            "has_php_error": false
+        },
+        "/admin/staff.php": {
+            "status": 200,
+            "location": null,
+            "denied": false,
+            "has_php_error": false
+        },
+        "/admin/trainers.php": {
+            "status": 200,
+            "location": null,
+            "denied": false,
+            "has_php_error": false
+        },
+        "/admin/roles.php": {
+            "status": 200,
+            "location": null,
+            "denied": false,
+            "has_php_error": false
+        },
+        "/admin/member-packages.php": {
+            "status": 200,
+            "location": null,
+            "denied": false,
+            "has_php_error": false
+        }
+    },
+    "all_accessible": true
+}

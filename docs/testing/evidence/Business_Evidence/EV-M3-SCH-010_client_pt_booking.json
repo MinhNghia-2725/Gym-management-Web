@@ -1,0 +1,26 @@
+{
+    "tc_id": "TC-M3-SCH-010",
+    "request": {
+        "trainer_id": 1,
+        "training_date": "2027-03-15T10:00",
+        "note": "QA_TV3_SCH010_PT"
+    },
+    "http_status": 200,
+    "response_json": {
+        "success": true,
+        "message": "Đặt lịch PT thành công."
+    },
+    "db_row": {
+        "id": 27,
+        "member_id": 71,
+        "trainer_id": 1,
+        "training_date": "2027-03-15 10:00:00",
+        "end_time": "2027-03-15 11:00:00",
+        "status": "pending",
+        "note": "QA_TV3_SCH010_PT"
+    },
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:41:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

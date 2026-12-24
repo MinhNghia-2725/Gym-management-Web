@@ -1,0 +1,58 @@
+{
+    "bad_email": {
+        "phone": "0912345678",
+        "email": "abc@",
+        "code": 200,
+        "json": {
+            "success": false,
+            "message": "Email không hợp lệ!",
+            "errors": {
+                "email": "Email không hợp lệ!"
+            }
+        }
+    },
+    "bad_phone_short": {
+        "phone": "12345",
+        "email": "qa_reg_p1@example.test",
+        "code": 200,
+        "json": {
+            "success": false,
+            "message": "Số điện thoại phải bắt đầu bằng 0 hoặc +84 và có 10-11 số!",
+            "errors": {
+                "phone": "Số điện thoại phải bắt đầu bằng 0 hoặc +84 và có 10-11 số!"
+            }
+        }
+    },
+    "bad_phone_12digits": {
+        "phone": "091234567890",
+        "email": "qa_reg_p2@example.test",
+        "code": 200,
+        "json": {
+            "success": false,
+            "message": "Số điện thoại phải bắt đầu bằng 0 hoặc +84 và có 10-11 số!",
+            "errors": {
+                "phone": "Số điện thoại phải bắt đầu bằng 0 hoặc +84 và có 10-11 số!"
+            }
+        }
+    },
+    "valid_phone_plus84": {
+        "phone": "+84912345678",
+        "email": "qa_reg_p3@example.test",
+        "code": 200,
+        "json": {
+            "success": true,
+            "message": "Đăng ký thành công! Vui lòng đăng nhập."
+        }
+    },
+    "valid_phone_11digits": {
+        "phone": "09123456789",
+        "email": "qa_reg_p4@example.test",
+        "code": 200,
+        "json": {
+            "success": true,
+            "message": "Đăng ký thành công! Vui lòng đăng nhập."
+        }
+    },
+    "ui_has_phone_regex_or_pattern": true,
+    "ui_has_email_validation": true
+}

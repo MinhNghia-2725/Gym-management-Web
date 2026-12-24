@@ -1,0 +1,18 @@
+{
+    "tc_id": "TC-M3-RPT-001",
+    "no_permission_user": {
+        "http_status": 200,
+        "body_snippet": "<script>alert('Bạn không có quyền này');if (window.history.length > 1) { window.history.back(); } else { window.location.href='../admin/no_permission.php'; }</script>",
+        "blocked_with_js_redirect_to_no_permission": true,
+        "note": "includes/auth_permission.php uses JS alert + redirect to ../admin/no_permission.php instead of HTTP 302/403; report data is NOT exposed."
+    },
+    "with_permission_user": {
+        "http_status": 200,
+        "shows_report": true,
+        "php_errors": []
+    },
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:43:11 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

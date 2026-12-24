@@ -1,0 +1,13 @@
+{
+    "tc_id": "TC-M2-PAY-003",
+    "checkout_has_bank_info": true,
+    "checkout_location": "invoice.php?order_id=160",
+    "db_order": {
+        "id": 160,
+        "payment_method": "bank_transfer",
+        "status": "pending",
+        "transfer_code": "TT999QA",
+        "proof_img": "order_1797830731_6b28b84bf00fe.png"
+    },
+    "proof_file_saved_on_disk": true
+}

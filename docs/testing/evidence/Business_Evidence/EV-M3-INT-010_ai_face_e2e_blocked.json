@@ -1,0 +1,12 @@
+{
+    "tc_id": "TC-M3-INT-010",
+    "ai_service_port_8000_listening": false,
+    "ai_service_env_exists": false,
+    "authorized_face_sample_images_provided": false,
+    "old_face_templates_used": false,
+    "note": "Blocked: AI Face Service (:8000) is not running, .env is absent, and no authorized sample face images are provided. Did NOT open or use the 6 legacy images in storage/face_templates/.",
+    "verdict": "Blocked",
+    "executed_at": "2026-12-23 15:46:05 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

@@ -1,0 +1,17 @@
+{
+    "tc_id": "TC-M3-SCH-009",
+    "base_class_id": 11,
+    "dup_room": {
+        "inserted": 0,
+        "flash": "[danger] Phòng tập đang bị trùng lịch với lớp \"QA_TV3_CLASS_BASE\"."
+    },
+    "dup_trainer": {
+        "inserted": 0,
+        "flash": "[danger] Huấn luyện viên đang bị trùng lịch với lớp \"QA_TV3_CLASS_BASE\"."
+    },
+    "php_errors": [],
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:41:47 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

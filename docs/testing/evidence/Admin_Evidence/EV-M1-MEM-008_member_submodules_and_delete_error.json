@@ -1,0 +1,23 @@
+{
+    "tc_id": "TC-M1-MEM-008",
+    "timestamp": "2026-12-24T05:02:11+01:00",
+    "member_tiers_php": {
+        "status": 200,
+        "has_php_error": false
+    },
+    "addresses_php": {
+        "status": 200,
+        "has_php_error": false
+    },
+    "member_packages_php": {
+        "status": 200,
+        "has_php_error": false
+    },
+    "member_package_delete_nonexistent_id_999999": {
+        "status": 200,
+        "alert_msg": "Đã xóa dữ liệu thành công!",
+        "has_php_error": false
+    },
+    "runtime_check_processFriendlyDbError_defined": "UNDEFINED",
+    "source_reference": "admin/process/member_package_delete.php:14 calls undefined function processFriendlyDbError()"
+}

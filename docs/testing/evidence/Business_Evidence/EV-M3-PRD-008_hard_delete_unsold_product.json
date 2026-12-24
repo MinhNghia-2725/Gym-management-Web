@@ -1,0 +1,21 @@
+{
+    "tc_id": "TC-M3-PRD-008",
+    "clean_unsold": {
+        "id": 26,
+        "remaining_rows": 0,
+        "php_errors": [],
+        "response": "alert(' XÓA THÀNH CÔNG!\\n\\n Sản phẩm: QA_TV3_PRD_DEL_CLEAN\\n Đã xóa HOÀN TOÀN khỏi hệ thống\\n Hình ảnh cũng đã được xóa');\n                    window.location.href='../products.php';"
+    },
+    "unsold_with_import_details": {
+        "id": 27,
+        "import_slip_id": 19,
+        "http_status": 200,
+        "remaining_rows": 0,
+        "php_errors": [],
+        "response_snippet": "alert(' XÓA THÀNH CÔNG!\\n\\n Sản phẩm: QA_TV3_PRD_DEL_IMP\\n Đã xóa HOÀN TOÀN khỏi hệ thống\\n Hình ảnh cũng đã được xóa');\n                    window.location.href='../products.php';"
+    },
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

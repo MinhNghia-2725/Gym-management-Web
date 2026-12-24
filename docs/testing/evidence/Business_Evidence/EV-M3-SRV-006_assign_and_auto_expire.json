@@ -1,0 +1,17 @@
+{
+    "tc_id": "TC-M3-SRV-006",
+    "assigned_record": {
+        "id": 32,
+        "member_id": 72,
+        "service_id": 15,
+        "start_date": "2026-12-23",
+        "end_date": "2027-01-02",
+        "status": "còn hiệu lực"
+    },
+    "overdue_record_id": 33,
+    "overdue_status_after_page_load": "hết hạn",
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:38 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

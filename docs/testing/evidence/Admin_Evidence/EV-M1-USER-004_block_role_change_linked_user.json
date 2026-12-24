@@ -1,0 +1,11 @@
+{
+    "tc_id": "TC-M1-USER-004",
+    "timestamp": "2026-12-24T05:02:05+01:00",
+    "linked_member_id": 47,
+    "role_id_before": 6,
+    "attempted_role_id": 5,
+    "post_status": 302,
+    "post_location": "../users.php?edit=94#editUserModal94",
+    "role_id_after": 6,
+    "error_shown_on_users_page": true
+}

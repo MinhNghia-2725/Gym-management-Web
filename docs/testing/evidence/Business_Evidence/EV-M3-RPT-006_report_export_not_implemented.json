@@ -1,0 +1,25 @@
+{
+    "tc_id": "TC-M3-RPT-006",
+    "reports_php_has_export_feature": false,
+    "reports_table_columns": [
+        "id",
+        "type",
+        "title",
+        "description",
+        "period_start",
+        "period_end",
+        "created_by",
+        "data",
+        "file_path",
+        "status",
+        "created_at",
+        "updated_at"
+    ],
+    "reports_table_row_count": 0,
+    "export_slip_print_php_exists": true,
+    "note": "Chức năng xuất báo cáo CSV/Excel/PDF trên admin/reports.php chưa được triển khai dù bảng reports có cột file_path. Riêng admin/export-slip-print.php là in phiếu xuất kho (HTML/window.print), không phải xuất báo cáo.",
+    "verdict": "Blocked",
+    "executed_at": "2026-12-23 15:42:42 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

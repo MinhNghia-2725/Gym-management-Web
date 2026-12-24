@@ -1,0 +1,64 @@
+{
+    "tc_id": "TC-M1-MEM-007",
+    "timestamp": "2026-12-24T05:02:10+01:00",
+    "member_tiers_table": [
+        {
+            "id": 1,
+            "name": "Đồng",
+            "level": 1,
+            "min_spent": "0.00"
+        },
+        {
+            "id": 2,
+            "name": "Bạc",
+            "level": 2,
+            "min_spent": "3000000.00"
+        },
+        {
+            "id": 3,
+            "name": "Vàng",
+            "level": 3,
+            "min_spent": "10000000.00"
+        },
+        {
+            "id": 4,
+            "name": "Bạch Kim",
+            "level": 4,
+            "min_spent": "30000000.00"
+        },
+        {
+            "id": 5,
+            "name": "Kim Cương",
+            "level": 5,
+            "min_spent": "50000000.00"
+        },
+        {
+            "id": 10,
+            "name": "Huyền Thoại",
+            "level": 6,
+            "min_spent": "100000000.00"
+        },
+        {
+            "id": 39,
+            "name": "Tối Cao",
+            "level": 9,
+            "min_spent": "300000000.00"
+        }
+    ],
+    "test_orders": {
+        "pending": 5000000,
+        "cancelled": 10000000,
+        "confirmed": 3000000,
+        "delivered": 4000000
+    },
+    "sql_expected_total_spent": 7000000,
+    "expected_tier": {
+        "id": 2,
+        "name": "Bạc",
+        "min_spent": "3000000.00"
+    },
+    "get_members_shows_7000000_vnd": true,
+    "db_tier_id_before_edit": 1,
+    "db_tier_id_after_edit": 2,
+    "db_members_total_spent_column_after_edit": 0
+}

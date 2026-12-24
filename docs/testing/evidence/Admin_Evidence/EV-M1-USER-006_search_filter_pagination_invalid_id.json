@@ -1,0 +1,48 @@
+{
+    "tc_id": "TC-M1-USER-006",
+    "timestamp": "2026-12-24T05:02:05+01:00",
+    "checks": {
+        "filter_username": {
+            "status": 200,
+            "location": null,
+            "has_php_error": false,
+            "contains_qa_user_01": true
+        },
+        "filter_role_status": {
+            "status": 200,
+            "location": null,
+            "has_php_error": false,
+            "contains_qa_user_01": false
+        },
+        "pagination_page_2": {
+            "status": 200,
+            "location": null,
+            "has_php_error": false,
+            "contains_qa_user_01": false
+        },
+        "invalid_page_str": {
+            "status": 200,
+            "location": null,
+            "has_php_error": false,
+            "contains_qa_user_01": false
+        },
+        "invalid_edit_id_999999": {
+            "status": 200,
+            "location": null,
+            "has_php_error": false,
+            "contains_qa_user_01": false
+        },
+        "invalid_edit_id_abc": {
+            "status": 200,
+            "location": null,
+            "has_php_error": false,
+            "contains_qa_user_01": false
+        },
+        "toggle_nonexistent_id": {
+            "status": 302,
+            "location": "../users.php",
+            "has_php_error": false,
+            "contains_qa_user_01": false
+        }
+    }
+}

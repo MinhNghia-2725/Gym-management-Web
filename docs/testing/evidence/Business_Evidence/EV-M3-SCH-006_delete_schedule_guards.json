@@ -1,0 +1,46 @@
+{
+    "tc_id": "TC-M3-SCH-006",
+    "results": {
+        "past_confirmed": {
+            "id": 21,
+            "date": "2025-01-10 08:00:00",
+            "status": "confirmed",
+            "deleted": false,
+            "flash": "[danger] Chỉ được xóa khi lịch còn ở tương lai hoặc đang chờ."
+        },
+        "past_completed": {
+            "id": 22,
+            "date": "2025-01-10 09:00:00",
+            "status": "completed",
+            "deleted": false,
+            "flash": "[danger] Chỉ được xóa khi lịch còn ở tương lai hoặc đang chờ."
+        },
+        "past_pending": {
+            "id": 23,
+            "date": "2025-01-10 10:00:00",
+            "status": "pending",
+            "deleted": true,
+            "flash": "[success] Xóa lịch tập thành công!"
+        },
+        "future_confirmed": {
+            "id": 24,
+            "date": "2027-03-11 11:00:00",
+            "status": "confirmed",
+            "deleted": true,
+            "flash": "[success] Xóa lịch tập thành công!"
+        },
+        "future_pending": {
+            "id": 25,
+            "date": "2027-03-11 12:00:00",
+            "status": "pending",
+            "deleted": true,
+            "flash": "[success] Xóa lịch tập thành công!"
+        }
+    },
+    "past_confirmed_and_completed_blocked": true,
+    "observation": "Guard checks: (training_date <= now && status !== pending). Future confirmed/completed AND past pending are ALLOWED to be deleted.",
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:41:47 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

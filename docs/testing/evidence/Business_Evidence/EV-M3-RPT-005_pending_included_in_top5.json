@@ -1,0 +1,21 @@
+{
+    "tc_id": "TC-M3-RPT-005",
+    "member_A_pending_50m": {
+        "member_id": 71,
+        "order_id": 174
+    },
+    "member_B_delivered_10m": {
+        "member_id": 72,
+        "order_id": 175
+    },
+    "ranked_member_ids": [
+        71,
+        72
+    ],
+    "member_A_included_despite_pending": true,
+    "member_A_ranked_above_B": true,
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:42:42 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

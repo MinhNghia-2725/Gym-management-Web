@@ -1,0 +1,158 @@
+{
+    "tc_id": "TC-M1-DB-002",
+    "timestamp": "2026-12-24T04:56:29+01:00",
+    "all_45_tables_without_pk": [],
+    "core_tables_audit": {
+        "users": {
+            "primary_key": [
+                "id"
+            ],
+            "auto_increment": [
+                "id"
+            ],
+            "unique_indexes": [
+                {
+                    "INDEX_NAME": "email",
+                    "cols": "email"
+                },
+                {
+                    "INDEX_NAME": "username",
+                    "cols": "username"
+                }
+            ]
+        },
+        "roles": {
+            "primary_key": [
+                "id"
+            ],
+            "auto_increment": [
+                "id"
+            ],
+            "unique_indexes": [
+                {
+                    "INDEX_NAME": "name",
+                    "cols": "name"
+                }
+            ]
+        },
+        "permission": {
+            "primary_key": [
+                "id"
+            ],
+            "auto_increment": [
+                "id"
+            ],
+            "unique_indexes": [
+                {
+                    "INDEX_NAME": "code",
+                    "cols": "code"
+                }
+            ]
+        },
+        "role_action_permissions": {
+            "primary_key": [
+                "id"
+            ],
+            "auto_increment": [
+                "id"
+            ],
+            "unique_indexes": [
+                {
+                    "INDEX_NAME": "uniq_role_permission_code",
+                    "cols": "role_id,permission_code"
+                }
+            ]
+        },
+        "departments": {
+            "primary_key": [
+                "id"
+            ],
+            "auto_increment": [
+                "id"
+            ],
+            "unique_indexes": []
+        },
+        "staff": {
+            "primary_key": [
+                "id"
+            ],
+            "auto_increment": [
+                "id"
+            ],
+            "unique_indexes": [
+                {
+                    "INDEX_NAME": "unique_staff_user",
+                    "cols": "users_id"
+                }
+            ]
+        },
+        "members": {
+            "primary_key": [
+                "id"
+            ],
+            "auto_increment": [
+                "id"
+            ],
+            "unique_indexes": [
+                {
+                    "INDEX_NAME": "unique_member_user",
+                    "cols": "users_id"
+                }
+            ]
+        },
+        "member_tiers": {
+            "primary_key": [
+                "id"
+            ],
+            "auto_increment": [
+                "id"
+            ],
+            "unique_indexes": [
+                {
+                    "INDEX_NAME": "uk_tier_level",
+                    "cols": "level"
+                },
+                {
+                    "INDEX_NAME": "uk_tier_name",
+                    "cols": "name"
+                }
+            ]
+        },
+        "trainers": {
+            "primary_key": [
+                "id"
+            ],
+            "auto_increment": [
+                "id"
+            ],
+            "unique_indexes": []
+        },
+        "products": {
+            "primary_key": [
+                "id"
+            ],
+            "auto_increment": [
+                "id"
+            ],
+            "unique_indexes": []
+        },
+        "orders": {
+            "primary_key": [
+                "id"
+            ],
+            "auto_increment": [
+                "id"
+            ],
+            "unique_indexes": []
+        },
+        "order_items": {
+            "primary_key": [
+                "id"
+            ],
+            "auto_increment": [
+                "id"
+            ],
+            "unique_indexes": []
+        }
+    }
+}

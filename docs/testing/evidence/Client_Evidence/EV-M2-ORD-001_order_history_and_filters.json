@@ -1,0 +1,10 @@
+{
+    "tc_id": "TC-M2-ORD-001",
+    "all_shows_a_only": true,
+    "filter_pending_ok": true,
+    "filter_confirmed_ok": true,
+    "filter_delivered_ok": true,
+    "filter_cancelled_ok": true,
+    "filter_date_valid_ok": true,
+    "filter_from_gt_to_empty_no_sql_err": true
+}

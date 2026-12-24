@@ -1,0 +1,42 @@
+{
+    "\/client\/index.php": {
+        "status": 200,
+        "location": null,
+        "has_viewport_meta": true,
+        "has_canvas_open": true,
+        "php_error": null,
+        "body_bytes": 50248
+    },
+    "\/client\/packages.php": {
+        "status": 200,
+        "location": null,
+        "has_viewport_meta": true,
+        "has_canvas_open": true,
+        "php_error": null,
+        "body_bytes": 45277
+    },
+    "\/client\/cart.php": {
+        "status": 200,
+        "location": null,
+        "has_viewport_meta": true,
+        "has_canvas_open": true,
+        "php_error": null,
+        "body_bytes": 37949
+    },
+    "\/client\/checkout.php": {
+        "status": 200,
+        "location": null,
+        "has_viewport_meta": true,
+        "has_canvas_open": true,
+        "php_error": null,
+        "body_bytes": 42319
+    },
+    "\/client\/profile.php": {
+        "status": 200,
+        "location": null,
+        "has_viewport_meta": true,
+        "has_canvas_open": true,
+        "php_error": null,
+        "body_bytes": 45374
+    }
+}

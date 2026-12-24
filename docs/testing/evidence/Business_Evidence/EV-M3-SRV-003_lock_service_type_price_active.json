@@ -1,0 +1,17 @@
+{
+    "tc_id": "TC-M3-SRV-003",
+    "service_id": 13,
+    "submitted": {
+        "type": "xoa bóp",
+        "price": 999999
+    },
+    "db_after": {
+        "name": "QA_TV3_SRV_LOCK_NEWNAME",
+        "type": "thư giãn",
+        "price": "300000.00"
+    },
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:38 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

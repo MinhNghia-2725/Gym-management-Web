@@ -1,0 +1,21 @@
+{
+    "tc_id": "TC-M2-ORD-002",
+    "order_detail_own_http": 200,
+    "order_detail_php_errors": [],
+    "order_detail_shows_correct_subtotal": true,
+    "invoice_own_http": 200,
+    "invoice_php_errors": [],
+    "invoice_shows_correct_total": true,
+    "order_detail_other_user_blocked": true,
+    "invoice_other_user_blocked": true,
+    "bad_ids_blocked": true,
+    "order_detail_php_warnings_exact": [
+        "warning p-2\">Chờ xác nhận",
+        "Warning",
+        "Undefined variable $display_location in ",
+        "Deprecated",
+        "deprecated in "
+    ],
+    "order_detail_summary_box": "Tạm tính: 200.000đ Giảm giá theo hạng: -0đ Giảm giá theo phiếu sử dụng: -0đ Số tiền đã giảm: -0đ Phí vận chuyển: 30.000đ Tổng cộng: 230.000đ",
+    "order_detail_address_box": "Địa chỉ giao hàng 1 Test St Warning: Undefined variable $display_location in C:\\xampp\\tmp\\gym_tv2_mirror\\client\\order-detail.php on line 173 Deprecated: htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\\xampp\\tmp\\gym_tv2_mirror\\client\\order-detail.php on line 173"
+}

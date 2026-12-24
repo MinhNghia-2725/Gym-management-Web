@@ -1,0 +1,27 @@
+{
+    "tc_id": "TC-M3-INT-004",
+    "client_cancel": {
+        "order_id": 187,
+        "response": {
+            "success": true,
+            "message": "Hủy đơn hàng thành công! Sản phẩm đã được hoàn lại kho."
+        },
+        "stock_before_cancel": 8,
+        "stock_after_cancel": 10,
+        "member_package_before": "active",
+        "member_package_after": "active",
+        "member_service_before": "còn hiệu lực",
+        "member_service_after": "còn hiệu lực"
+    },
+    "admin_cancel": {
+        "order_id": 188,
+        "stock_before_cancel": 8,
+        "stock_after_cancel": 8,
+        "member_package_after": "active",
+        "member_service_after": "còn hiệu lực"
+    },
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:45:59 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

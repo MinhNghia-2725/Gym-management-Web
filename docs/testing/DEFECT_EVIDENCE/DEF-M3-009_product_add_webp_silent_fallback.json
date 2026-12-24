@@ -1,0 +1,15 @@
+{
+    "tc_id": "TC-M3-PRD-004",
+    "webp_db_row": {
+        "id": 25,
+        "img": "default-product.jpg"
+    },
+    "webp_silently_fell_back_to_default": true,
+    "txt_rejected": true,
+    "txt_http_status": 302,
+    "txt_location": "../products.php",
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:44:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

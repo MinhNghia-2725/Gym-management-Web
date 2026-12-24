@@ -1,0 +1,65 @@
+{
+    "tc_id": "TC-M2-LOGIN-004",
+    "unauthenticated_pages": {
+        "\/client\/profile.php": {
+            "code": 302,
+            "location": "login.php",
+            "redirects_to_login_js_or_alert": false,
+            "body_snippet": ""
+        },
+        "\/client\/my-membership.php": {
+            "code": 302,
+            "location": "login.php",
+            "redirects_to_login_js_or_alert": false,
+            "body_snippet": ""
+        },
+        "\/client\/my-packages.php": {
+            "code": 302,
+            "location": "login.php?redirect=my-packages.php",
+            "redirects_to_login_js_or_alert": false,
+            "body_snippet": ""
+        },
+        "\/client\/addresses.php": {
+            "code": 302,
+            "location": "login.php",
+            "redirects_to_login_js_or_alert": false,
+            "body_snippet": ""
+        },
+        "\/client\/checkout.php": {
+            "code": 200,
+            "location": null,
+            "redirects_to_login_js_or_alert": true,
+            "body_snippet": "<script>alert('Vui lòng đăng nhập để tiến hành thanh toán!'); window.location.href='login.php';<\/script>"
+        },
+        "\/client\/order-history.php": {
+            "code": 302,
+            "location": "login.php",
+            "redirects_to_login_js_or_alert": false,
+            "body_snippet": ""
+        },
+        "\/client\/order-detail.php?id=1": {
+            "code": 302,
+            "location": "login.php",
+            "redirects_to_login_js_or_alert": false,
+            "body_snippet": ""
+        },
+        "\/client\/invoice.php?order_id=1": {
+            "code": 302,
+            "location": "login.php",
+            "redirects_to_login_js_or_alert": false,
+            "body_snippet": ""
+        }
+    },
+    "ajax_update_profile_unauth": {
+        "code": 200,
+        "json": {
+            "success": false,
+            "message": "Bạn chưa đăng nhập!"
+        },
+        "raw": null
+    },
+    "logged_in_access_login_php": {
+        "code": 302,
+        "location": "index.php"
+    }
+}

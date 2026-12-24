@@ -1,0 +1,15 @@
+{
+    "tc_id": "TC-M2-PROF-001",
+    "profile_page_code": 200,
+    "profile_contains_name_and_email": true,
+    "profile_php_error": null,
+    "get_profile_http_code": 200,
+    "get_profile_json": null,
+    "get_profile_raw_preview": "\nFatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.birthdate' in 'field list' in C:\\xampp\\tmp\\gym_tv2_mirror\\client\\ajax\\get-profile.php:16\nStack trace:\n#0 C:\\xampp\\tmp\\gym_tv2_mirror\\client\\ajax\\get-profile.php(16): mysqli-&gt;prepare('SELECT u.email,...')\n#1 {main}\n  thrown in C:\\xampp\\tmp\\gym_tv2_mirror\\client\\ajax\\get-profile.php on line 16\n",
+    "members_has_birthdate": false,
+    "members_has_gender": false,
+    "my_membership_code": 200,
+    "my_membership_contains_bmi": true,
+    "my_membership_contains_spent": true,
+    "my_membership_php_error": null
+}

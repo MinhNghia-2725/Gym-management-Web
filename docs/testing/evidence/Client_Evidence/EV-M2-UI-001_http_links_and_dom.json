@@ -1,0 +1,247 @@
+{
+    "tc_id": "TC-M2-UI-001",
+    "environment": "http:\/\/127.0.0.1:8088 \/ gym_management_test",
+    "home_guest_status": 200,
+    "home_logged_status": 200,
+    "dom_checks_guest": {
+        "has_gs_panel": true,
+        "has_gs_input": true,
+        "has_faqBot": true,
+        "has_canvas_open": true,
+        "has_dropdown_khac": true
+    },
+    "dom_checks_logged": {
+        "login_success": true,
+        "has_cart_badge": true,
+        "has_notification_badge": true,
+        "shows_username_or_logout": true
+    },
+    "php_errors_guest": null,
+    "php_errors_logged": null,
+    "links_checked_count": 37,
+    "broken_links": [],
+    "all_links": [
+        {
+            "href": "assets\/css\/bootstrap.min.css",
+            "path": "\/client\/assets\/css\/bootstrap.min.css",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/css\/font-awesome.min.css",
+            "path": "\/client\/assets\/css\/font-awesome.min.css",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/css\/flaticon.css",
+            "path": "\/client\/assets\/css\/flaticon.css",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/css\/owl.carousel.min.css",
+            "path": "\/client\/assets\/css\/owl.carousel.min.css",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/css\/barfiller.css",
+            "path": "\/client\/assets\/css\/barfiller.css",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/css\/magnific-popup.css",
+            "path": "\/client\/assets\/css\/magnific-popup.css",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/css\/slicknav.min.css",
+            "path": "\/client\/assets\/css\/slicknav.min.css",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/css\/style.css?v=2.0",
+            "path": "\/client\/assets\/css\/style.css?v=2.0",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/css\/custom-shop.css",
+            "path": "\/client\/assets\/css\/custom-shop.css",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/css\/chatbot-faq.css",
+            "path": "\/client\/assets\/css\/chatbot-faq.css",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "cart.php",
+            "path": "\/client\/cart.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "login.php",
+            "path": "\/client\/login.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "index.php",
+            "path": "\/client\/index.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "about.php",
+            "path": "\/client\/about.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "classes.php",
+            "path": "\/client\/classes.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "services.php",
+            "path": "\/client\/services.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "trainers.php",
+            "path": "\/client\/trainers.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "pt-booking.php",
+            "path": "\/client\/pt-booking.php",
+            "status": 302,
+            "location": "login.php?redirect=pt-booking.php"
+        },
+        {
+            "href": "packages.php",
+            "path": "\/client\/packages.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "nutrition.php",
+            "path": "\/client\/nutrition.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "products.php",
+            "path": "\/client\/products.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "bmi-calculator.php",
+            "path": "\/client\/bmi-calculator.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "gallery.php",
+            "path": "\/client\/gallery.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "blog.php",
+            "path": "\/client\/blog.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "contact.php",
+            "path": "\/client\/contact.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "subscription.php",
+            "path": "\/client\/subscription.php",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "product-detail.php?id=19",
+            "path": "\/client\/product-detail.php?id=19",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "product-detail.php?id=2",
+            "path": "\/client\/product-detail.php?id=2",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "product-detail.php?id=1",
+            "path": "\/client\/product-detail.php?id=1",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "product-detail.php?id=4",
+            "path": "\/client\/product-detail.php?id=4",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/img\/gallery\/gallery-1.jpg",
+            "path": "\/client\/assets\/img\/gallery\/gallery-1.jpg",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/img\/gallery\/gallery-2.jpg",
+            "path": "\/client\/assets\/img\/gallery\/gallery-2.jpg",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/img\/gallery\/gallery-3.jpg",
+            "path": "\/client\/assets\/img\/gallery\/gallery-3.jpg",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/img\/gallery\/gallery-4.jpg",
+            "path": "\/client\/assets\/img\/gallery\/gallery-4.jpg",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/img\/gallery\/gallery-5.jpg",
+            "path": "\/client\/assets\/img\/gallery\/gallery-5.jpg",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "assets\/img\/gallery\/gallery-6.jpg",
+            "path": "\/client\/assets\/img\/gallery\/gallery-6.jpg",
+            "status": 200,
+            "location": null
+        },
+        {
+            "href": "register.php",
+            "path": "\/client\/register.php",
+            "status": 200,
+            "location": null
+        }
+    ]
+}

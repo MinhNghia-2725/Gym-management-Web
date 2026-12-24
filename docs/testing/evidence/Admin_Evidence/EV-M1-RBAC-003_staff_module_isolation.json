@@ -1,0 +1,31 @@
+{
+    "tc_id": "TC-M1-RBAC-003",
+    "timestamp": "2026-12-24T05:01:01+01:00",
+    "role": "QA_M1_ROLE_MEM_VIEW (MANAGE_MEMBERS view only)",
+    "pages": {
+        "/admin/members.php": {
+            "status": 200,
+            "denied": false,
+            "has_php_error": false,
+            "snippet": "Quản lý Hội Viên | Admin Home 3 3 Thông báo Thông báo mới Xem tất cả Hồ sơ Cài đặt Đăng xuất Trung Kiên Gym qa_m1_staff_mem Dashboard Quản lý tài khoản Người dùng Vai trò Quản lý nhân viên Quản lý hội viên Hội viên Gói tập HV Hạng hội viên Địa chỉ Máy đo BMI Lịch sử đo BMI Đăng ký khuôn mặt Điểm dan"
+        },
+        "/admin/users.php": {
+            "status": 200,
+            "denied": true,
+            "has_php_error": false,
+            "snippet": "alert('Bạn không có quyền này');if (window.history.length > 1) { window.history.back(); } else { window.location.href='../admin/no_permission.php'; }"
+        },
+        "/admin/roles.php": {
+            "status": 200,
+            "denied": true,
+            "has_php_error": false,
+            "snippet": "alert('Bạn không có quyền này');if (window.history.length > 1) { window.history.back(); } else { window.location.href='../admin/no_permission.php'; }"
+        },
+        "/admin/staff.php": {
+            "status": 200,
+            "denied": true,
+            "has_php_error": false,
+            "snippet": "alert('Bạn không có quyền này');if (window.history.length > 1) { window.history.back(); } else { window.location.href='../admin/no_permission.php'; }"
+        }
+    }
+}

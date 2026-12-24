@@ -1,0 +1,28 @@
+{
+    "tc_id": "TC-M2-REG-001",
+    "api_http_code": 200,
+    "api_response": {
+        "success": true,
+        "message": "Đăng ký thành công! Vui lòng đăng nhập."
+    },
+    "ui_redirects_to_login_registered_success": true,
+    "db_user": {
+        "id": 66,
+        "username": "testm2_01",
+        "email": "testm2_01@example.com",
+        "phone": "0912345678",
+        "role_id": 6,
+        "status": "active",
+        "is_bcrypt": true,
+        "password_verify_ok": true
+    },
+    "db_member": {
+        "id": 47,
+        "users_id": 66,
+        "full_name": "Test Member 2",
+        "phone": "0912345678",
+        "tier_id": 1,
+        "total_spent": "0.00",
+        "status": "active"
+    }
+}

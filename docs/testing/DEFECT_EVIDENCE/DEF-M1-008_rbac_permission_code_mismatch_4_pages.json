@@ -1,0 +1,35 @@
+{
+  "tc_id": "TC-M1-RBAC-007",
+  "timestamp": "2026-12-24T05:01:01+01:00",
+  "inventory_only_user_results": {
+    "/admin/suppliers.php": {
+      "status": 200,
+      "denied": true,
+      "snippet": "alert('Bạn không có quyền này');if (window.history.length > 1) { window.history.back(); } else { window.location.href='../admin/no_permission.php'; }"
+    },
+    "/admin/export-slips.php": {
+      "status": 200,
+      "denied": true,
+      "snippet": "alert('Bạn không có quyền này');if (window.history.length > 1) { window.history.back(); } else { window.location.href='../admin/no_permission.php'; }"
+    },
+    "/admin/import-slips.php (control)": {
+      "status": 200,
+      "denied": false
+    }
+  },
+  "promotions_only_user_results": {
+    "/admin/tier-promotions.php": {
+      "status": 200,
+      "denied": true,
+      "snippet": "alert('Bạn không có quyền này');if (window.history.length > 1) { window.history.back(); } else { window.location.href='../admin/no_permission.php'; }"
+    },
+    "/admin/promotion-usage.php": {
+      "status": 200,
+      "denied": true,
+      "snippet": "alert('Bạn không có quyền này');if (window.history.length > 1) { window.history.back(); } else { window.location.href='../admin/no_permission.php'; }"
+    }
+  },
+  "defect_id": "DEF-M1-008",
+  "severity": "High",
+  "priority": "P2 - High"
+}

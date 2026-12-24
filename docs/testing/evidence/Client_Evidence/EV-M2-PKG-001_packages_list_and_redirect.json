@@ -1,0 +1,12 @@
+{
+    "tc_id": "TC-M2-PKG-001",
+    "packages_http": 200,
+    "active_count_db": 9,
+    "all_active_shown": true,
+    "inactive_shown": false,
+    "package_register_redirect": {
+        "code": 302,
+        "location": "packages.php#package-1"
+    },
+    "expected_anchor": "#package-1"
+}

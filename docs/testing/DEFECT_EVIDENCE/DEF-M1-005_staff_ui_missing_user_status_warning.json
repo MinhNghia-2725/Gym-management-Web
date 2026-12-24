@@ -1,0 +1,18 @@
+{
+  "tc_id": "TC-M1-STAFF-004",
+  "timestamp": "2026-12-24T05:02:11+01:00",
+  "ui_check": {
+    "add_dropdown_option_html_for_locked_user": "<option value=\"99\" data-name=\"QA Locked Free Staff\" data-phone=\"0903334477\" data-position=\"Lễ tân\" data-user-status=\"\">",
+    "add_dropdown_has_data_user_status_locked": false,
+    "edit_js_ensureStaffUserOption_sets_data_user_status": false
+  },
+  "backend_check": {
+    "post_status": 200,
+    "alert_msg": "Không thể đặt staff ở trạng thái đang làm khi tài khoản user đang bị khóa.",
+    "staff_status_after_post": "inactive",
+    "backend_rejected": true
+  },
+  "defect_id": "DEF-M1-005",
+  "severity": "Medium",
+  "priority": "P2 - High"
+}

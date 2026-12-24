@@ -1,0 +1,23 @@
+{
+    "tc_id": "TC-M3-SCH-004",
+    "schedule_A_id": 17,
+    "schedule_B_id": 18,
+    "request_post_status": 302,
+    "request_post_location": "training-schedules.php",
+    "php_errors_on_post": [],
+    "flash_after_redirect": "[success] Cập nhật lịch tập thành công!",
+    "schedule_A_after": {
+        "id": 17,
+        "member_id": 71,
+        "trainer_id": 1,
+        "training_date": "2027-03-11 14:15:00",
+        "end_time": "2027-03-11 15:15:00",
+        "status": "pending",
+        "note": "QA_TV3_SCH004_A_MOVED_OVERLAP"
+    },
+    "overlap_bypassed": true,
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:41:47 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

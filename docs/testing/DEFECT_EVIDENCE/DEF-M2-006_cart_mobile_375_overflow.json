@@ -1,0 +1,12 @@
+{
+  "defect_id": "DEF-M2-006",
+  "tc_id": "TC-M2-UI-002",
+  "url": "http://127.0.0.1:8088/client/cart.php",
+  "viewport": "375x812",
+  "body_width_px": 360,
+  "cart_table_width_px": 361.97,
+  "cart_table_x_px": 15,
+  "cart_table_right_edge_px": 376.97,
+  "horizontal_scroll_shift_px": 17,
+  "root_cause": "div.cart-table lacks overflow-x / Bootstrap .table-responsive wrapper in client/cart.php:34-35"
+}

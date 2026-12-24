@@ -1,0 +1,40 @@
+{
+    "tc_id": "TC-M3-INT-009",
+    "enroll_empty": {
+        "http": 422,
+        "json": {
+            "success": false,
+            "message": "Thiếu member_id hoặc image_base64."
+        },
+        "php_errors": []
+    },
+    "verify_empty": {
+        "http": 422,
+        "json": {
+            "success": false,
+            "message": "Thiếu image_base64."
+        },
+        "php_errors": []
+    },
+    "enroll_service_down": {
+        "http": 502,
+        "json": {
+            "success": false,
+            "message": "Không kết nối được AI service: Failed to connect to 127.0.0.1 port 8000 after 2030 ms: Couldn't connect to server"
+        },
+        "php_errors": []
+    },
+    "verify_service_down": {
+        "http": 502,
+        "json": {
+            "success": false,
+            "message": "Không kết nối được AI service: Failed to connect to 127.0.0.1 port 8000 after 2033 ms: Couldn't connect to server"
+        },
+        "php_errors": []
+    },
+    "note": "Validation & graceful JSON error handling when AI Service :8000 is OFF verified. Real face inference is Blocked (see TC-M3-INT-010). Did NOT touch storage/face_templates/.",
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:46:04 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

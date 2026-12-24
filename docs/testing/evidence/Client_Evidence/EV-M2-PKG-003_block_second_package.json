@@ -1,0 +1,12 @@
+{
+    "tc_id": "TC-M2-PKG-003",
+    "case2_already_in_cart_api": {
+        "success": false,
+        "message": "Bạn đang có gói tập trong giỏ hàng. Hãy thanh toán hoặc xóa gói cũ trước khi thêm gói mới."
+    },
+    "case1_active_pkg_api": {
+        "success": false,
+        "message": "Bạn đang có gói tập hoạt động. Vui lòng chờ gói cũ hết hạn hoặc hủy trước khi đăng ký gói mới."
+    },
+    "case1_ui_has_warning_or_disabled": true
+}

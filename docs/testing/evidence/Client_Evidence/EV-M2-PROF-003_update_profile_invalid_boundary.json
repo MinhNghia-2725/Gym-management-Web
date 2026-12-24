@@ -1,0 +1,69 @@
+{
+    "tc_id": "TC-M2-PROF-003",
+    "cases": {
+        "empty_fullname": {
+            "code": 200,
+            "json": {
+                "success": false,
+                "message": "Họ tên là bắt buộc!"
+            }
+        },
+        "bad_phone": {
+            "code": 200,
+            "json": {
+                "success": false,
+                "message": "Số điện thoại phải đúng 10 chữ số!"
+            }
+        },
+        "height_zero": {
+            "code": 200,
+            "json": {
+                "success": false,
+                "message": "Chiều cao phải là số dương!"
+            }
+        },
+        "height_neg5": {
+            "code": 200,
+            "json": {
+                "success": false,
+                "message": "Chiều cao phải là số dương!"
+            }
+        },
+        "height_301": {
+            "code": 200,
+            "json": {
+                "success": true,
+                "message": "Cập nhật thông tin thành công!",
+                "avatar_url": "..\/assets\/uploads\/avatars\/avatar_73_1797830146.png"
+            }
+        },
+        "weight_301": {
+            "code": 200,
+            "json": {
+                "success": true,
+                "message": "Cập nhật thông tin thành công!",
+                "avatar_url": "..\/assets\/uploads\/avatars\/avatar_73_1797830146.png"
+            }
+        },
+        "fake_jpg_txt": {
+            "code": 200,
+            "json": {
+                "success": false,
+                "message": "File tải lên không phải là ảnh hợp lệ!"
+            }
+        },
+        "file_over_5mb": {
+            "code": 200,
+            "json": {
+                "success": false,
+                "message": "Avatar không được vượt quá 5MB!"
+            }
+        }
+    },
+    "db_member_after": {
+        "full_name": "Nguyễn Văn Test",
+        "phone": "0987654321",
+        "height": "175.00",
+        "weight": "301.00"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "tc_id": "TC-M3-REV-005",
+    "revenue_card_filter": "status IN ('confirmed', 'delivered')",
+    "top_products_filter": "o.status <> 'cancelled' (includes 'pending')",
+    "pending_order_id": 171,
+    "pending_product_name": "QA_TV3_PENDING_TOP_PROD",
+    "pending_product_qty_seeded": 30,
+    "pending_product_appears_in_top_products": true,
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:42:42 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

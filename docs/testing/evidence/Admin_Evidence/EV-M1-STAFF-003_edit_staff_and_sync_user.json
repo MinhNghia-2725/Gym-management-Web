@@ -1,0 +1,15 @@
+{
+    "tc_id": "TC-M1-STAFF-003",
+    "timestamp": "2026-12-24T05:02:11+01:00",
+    "post_status": 200,
+    "alert_msg": "Cập nhật staff thành công!",
+    "db_staff_after": {
+        "id": 22,
+        "users_id": 97,
+        "full_name": "QA Nhan Vien 01",
+        "position": "Kế toán",
+        "department_id": 2,
+        "status": "active"
+    },
+    "db_user_role_id_after": 8
+}

@@ -1,0 +1,19 @@
+{
+    "tc_id": "TC-M3-SCH-003",
+    "existing_schedule_id": 16,
+    "request": {
+        "member_id": 71,
+        "trainer_id": 1,
+        "date": "2027-03-10",
+        "start": "09:15",
+        "end": "10:15"
+    },
+    "http_status": 200,
+    "flash": "[danger] Huấn luyện viên này đã có lịch dạy trùng thời gian.",
+    "php_errors": [],
+    "db_inserted_count": 0,
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:41:47 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

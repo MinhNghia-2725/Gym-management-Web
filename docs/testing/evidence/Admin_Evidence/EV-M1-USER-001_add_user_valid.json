@@ -1,0 +1,17 @@
+{
+    "tc_id": "TC-M1-USER-001",
+    "timestamp": "2026-12-24T05:02:04+01:00",
+    "post_status": 302,
+    "post_location": "../users.php",
+    "db_user_sanitized": {
+        "id": 94,
+        "username": "qa_user_01",
+        "full_name": "QA User 01",
+        "email": "qa_user_01@test.local",
+        "phone": "0901112233",
+        "role_id": 6,
+        "status": "active",
+        "is_bcrypt": true,
+        "password_verify_ok": true
+    }
+}

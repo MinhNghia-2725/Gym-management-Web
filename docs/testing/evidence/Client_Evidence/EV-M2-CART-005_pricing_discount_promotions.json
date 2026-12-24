@@ -1,0 +1,35 @@
+{
+    "tc_id": "TC-M2-CART-005",
+    "tier": {
+        "id": 2,
+        "name": "Bạc",
+        "base_discount": "5.00"
+    },
+    "product_unit_orig": 1850500,
+    "product_qty": 2,
+    "product_unit_after_base_once": 1757975,
+    "package_price": 500000,
+    "expected_subtotal_single_base_discount": 4015950,
+    "expected_buggy_double_discount_amount": 200798,
+    "expected_buggy_final_subtotal": 3815152,
+    "cart_proceed_checkout_no_promo": "Giá gốc: 4.015.950đ Giảm giá hạng Bạc (5%) -200.798đ Tổng cộng: 3.815.152đ Tiến hành thanh toán",
+    "cart_proceed_checkout_with_10pct_promo": "Giá gốc: 4.015.950đ Giảm giá hạng Bạc (5%) -200.798đ Ưu đãi: QA Promo 10pct -381.515đ Tổng cộng: 3.433.637đ Tiến hành thanh toán",
+    "cart_proceed_checkout_after_clear": "Giá gốc: 4.015.950đ Giảm giá hạng Bạc (5%) -200.798đ Tổng cộng: 3.815.152đ Tiến hành thanh toán",
+    "double_discount_confirmed_on_cart": true,
+    "apply_wrong_tier": {
+        "success": false,
+        "message": "Ưu đãi này không dành cho hạng của bạn!"
+    },
+    "apply_expired": {
+        "success": false,
+        "message": "Ưu đãi không tồn tại hoặc đã hết hạn!"
+    },
+    "apply_valid": {
+        "success": true,
+        "message": "Đã áp dụng ưu đãi: QA Promo 10pct"
+    },
+    "apply_clear_0": {
+        "success": true,
+        "message": "Đã bỏ ưu đãi"
+    }
+}

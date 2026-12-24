@@ -1,0 +1,12 @@
+{
+    "tc_id": "TC-M1-MEM-005",
+    "timestamp": "2026-12-24T05:02:10+01:00",
+    "ai_service_8000_online": false,
+    "get_delete_status": 200,
+    "has_php_error": false,
+    "alert_msg": "Đã chuyển hội viên sang trạng thái không hoạt động! &times;",
+    "db_member_after": {
+        "id": 48,
+        "status": "inactive"
+    }
+}

@@ -1,0 +1,80 @@
+{
+  "tc_id": "TC-M1-DB-007",
+  "timestamp": "2026-12-24T04:56:29+01:00",
+  "cross_table_checks": {
+    "users_in_both_members_and_staff": [
+      {
+        "users_id": 32,
+        "member_id": 24,
+        "staff_id": 7,
+        "username": "vominhbao"
+      },
+      {
+        "users_id": 38,
+        "member_id": 27,
+        "staff_id": 8,
+        "username": "trinhquocviet"
+      }
+    ],
+    "members_missing_or_null_users_id": [],
+    "members_with_non_member_role": [
+      {
+        "member_id": 1,
+        "users_id": 1,
+        "username": "truongtrungkien",
+        "role_id": 3,
+        "role_name": null
+      },
+      {
+        "member_id": 2,
+        "users_id": 2,
+        "username": "nguyentuonghuy",
+        "role_id": 3,
+        "role_name": null
+      },
+      {
+        "member_id": 3,
+        "users_id": 3,
+        "username": "nguyennguyenbao",
+        "role_id": 3,
+        "role_name": null
+      },
+      {
+        "member_id": 22,
+        "users_id": 23,
+        "username": "dangminhkhoa",
+        "role_id": 7,
+        "role_name": "Lễ tân"
+      },
+      {
+        "member_id": 24,
+        "users_id": 32,
+        "username": "vominhbao",
+        "role_id": 9,
+        "role_name": "Kỹ thuật viên"
+      },
+      {
+        "member_id": 27,
+        "users_id": 38,
+        "username": "trinhquocviet",
+        "role_id": 15,
+        "role_name": "Nhân viên kho"
+      },
+      {
+        "member_id": 32,
+        "users_id": 43,
+        "username": "luongthithu",
+        "role_id": 8,
+        "role_name": "Kế toán"
+      }
+    ],
+    "staff_with_member_role": [],
+    "orders_orphan_member": [],
+    "order_items_orphan_order": [],
+    "class_registrations_orphan_member_or_class": [],
+    "duplicate_emails_in_users": []
+  },
+  "defect_id": "DEF-M1-011",
+  "severity": "Medium",
+  "priority": "P2 - High"
+}

@@ -1,0 +1,21 @@
+{
+  "tc_id": "TC-M1-AUTH-004",
+  "timestamp": "2026-12-24T05:01:00+01:00",
+  "test_user": {
+    "username": "qa_m1_member",
+    "role_id": 6,
+    "role_name": "Hội viên",
+    "status": "active"
+  },
+  "login_post_status": 302,
+  "login_post_location": "index.php",
+  "dashboard_get_status": 200,
+  "dashboard_get_location": null,
+  "dashboard_contains_revenue_or_admin_ui": true,
+  "dashboard_body_snippet": "Dashboard | Admin Home 3 3 Thông báo Thông báo mới Xem tất cả Hồ sơ Cài đặt Đăng xuất Trung Kiên Gym qa_m1_member Dashboard Quản lý tài khoản Người dùng Vai trò Quản lý nhân viên Quản lý hội viên Hội viên Gói tập HV Hạng hội viên Địa chỉ Máy đo BMI Lịch sử đo BMI Đăng ký khuôn mặt Điểm danh khuôn mặ",
+  "users_page_status": 200,
+  "users_page_denied": true,
+  "defect_id": "DEF-M1-001",
+  "severity": "Critical",
+  "priority": "P1 - Urgent"
+}

@@ -1,0 +1,28 @@
+{
+    "tc_id": "TC-M3-REV-001",
+    "http_status": 200,
+    "php_errors": [],
+    "sql_expected": {
+        "rev_today": "2000000.00",
+        "rev_this_month": "2050000.00",
+        "rev_last_month": "2000000.00"
+    },
+    "expected_formatted": {
+        "today": "2.000.000 đ",
+        "this_month": "2.050.000 đ",
+        "last_month": "2.000.000 đ"
+    },
+    "matched_in_html": {
+        "today": true,
+        "this_month": true,
+        "last_month": true
+    },
+    "parsed_cards": {
+        "today": "2.000.000",
+        "this_month": "2.050.000"
+    },
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:42:42 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

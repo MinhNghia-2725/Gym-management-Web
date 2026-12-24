@@ -1,0 +1,49 @@
+{
+    "tc_id": "TC-M1-DB-005",
+    "timestamp": "2026-12-24T04:56:29+01:00",
+    "counts_before": {
+        "users": 45,
+        "members": 22,
+        "staff": 12,
+        "trainers": 6
+    },
+    "counts_after_add": {
+        "users": 47,
+        "members": 23,
+        "staff": 13,
+        "trainers": 7
+    },
+    "after_update": {
+        "member": {
+            "id": 43,
+            "users_id": 58,
+            "full_name": "QA DB005 Member Updated",
+            "weight": "66.00",
+            "status": "active"
+        },
+        "staff": {
+            "id": 18,
+            "users_id": 59,
+            "full_name": "QA DB005 Staff Updated",
+            "status": "active"
+        },
+        "trainer": {
+            "id": 12,
+            "full_name": "QA DB005 Trainer Updated",
+            "status": "hoạt động"
+        }
+    },
+    "after_soft_hard_delete": {
+        "user_mem_status": "locked",
+        "member_status": "inactive",
+        "staff_status": "inactive",
+        "trainer_exists": false
+    },
+    "counts_after_cleanup": {
+        "users": 45,
+        "members": 22,
+        "staff": 12,
+        "trainers": 6
+    },
+    "restored_to_initial_counts": true
+}

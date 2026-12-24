@@ -1,0 +1,11 @@
+{
+    "tc_id": "TC-M2-ORD-003",
+    "api_json": {
+        "success": true,
+        "message": "Hủy đơn hàng thành công! Sản phẩm đã được hoàn lại kho."
+    },
+    "status_after": "cancelled",
+    "stock_before": 23,
+    "stock_after": 25,
+    "stock_delta": 2
+}

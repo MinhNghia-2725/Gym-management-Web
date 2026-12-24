@@ -1,0 +1,16 @@
+{
+    "tc_id": "TC-M3-INT-003",
+    "product_id": 31,
+    "order_id": 186,
+    "initial_stock": 10,
+    "qty_ordered": 2,
+    "stock_after_checkout_pending": 8,
+    "stock_after_admin_confirmed": 8,
+    "stock_after_admin_delivered": 6,
+    "expected_final_stock": 8,
+    "double_deduction_detected": true,
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:45:59 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

@@ -1,0 +1,12 @@
+{
+    "tc_id": "TC-M3-RPT-003",
+    "empty_range_2020_01_rows": 0,
+    "this_month_rows": 2,
+    "sql_this_month_distinct_members": 2,
+    "has_clear_filter_link": true,
+    "clear_filter_restores_all_top5": true,
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:42:42 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

@@ -1,0 +1,14 @@
+{
+    "tc_id": "TC-M1-MEM-002",
+    "timestamp": "2026-12-24T05:02:05+01:00",
+    "dup_member_user": {
+        "status": 200,
+        "alert": "Không thể lưu hội viên. &times;"
+    },
+    "already_staff_user": {
+        "status": 200,
+        "alert": "Không thể lưu hội viên. &times;"
+    },
+    "members_count_before": 24,
+    "members_count_after": 24
+}

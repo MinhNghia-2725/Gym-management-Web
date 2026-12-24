@@ -1,0 +1,23 @@
+{
+    "tc_id": "TC-M1-AUTH-001",
+    "timestamp": "2026-12-24T05:01:00+01:00",
+    "test_user": {
+        "username": "qa_m1_admin",
+        "role_id": 4,
+        "status": "active"
+    },
+    "step1_get_login": {
+        "status": 200,
+        "has_form": true
+    },
+    "step2_post_login": {
+        "status": 302,
+        "location": "index.php"
+    },
+    "step3_get_dashboard": {
+        "status": 200,
+        "location": null,
+        "has_dashboard_title": true,
+        "has_php_error": false
+    }
+}

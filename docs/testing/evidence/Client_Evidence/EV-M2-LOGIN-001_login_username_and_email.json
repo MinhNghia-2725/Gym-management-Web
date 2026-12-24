@@ -1,0 +1,28 @@
+{
+    "tc_id": "TC-M2-LOGIN-001",
+    "login_by_username": {
+        "code": 200,
+        "json": {
+            "success": true,
+            "message": "Đăng nhập thành công!",
+            "redirect": "index.php"
+        },
+        "set_cookie": [
+            "PHPSESSID=[REDACTED]; path=[REDACTED]"
+        ]
+    },
+    "header_shows_account_menu_u": true,
+    "logout_redirect": {
+        "code": 302,
+        "location": "login.php?logout=success"
+    },
+    "login_by_email": {
+        "code": 200,
+        "json": {
+            "success": true,
+            "message": "Đăng nhập thành công!",
+            "redirect": "index.php"
+        }
+    },
+    "header_shows_account_menu_e": true
+}

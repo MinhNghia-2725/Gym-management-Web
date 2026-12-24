@@ -1,0 +1,17 @@
+{
+    "tc_id": "TC-M3-PRD-005",
+    "unauth_request": {
+        "http_status": 200,
+        "location": null,
+        "exposes_edit_form": true
+    },
+    "no_permission_request": {
+        "http_status": 200,
+        "location": null,
+        "exposes_edit_form": true
+    },
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:44:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

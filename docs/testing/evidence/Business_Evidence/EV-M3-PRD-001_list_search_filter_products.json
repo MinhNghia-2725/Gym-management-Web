@@ -1,0 +1,18 @@
+{
+    "tc_id": "TC-M3-PRD-001",
+    "all_http": 200,
+    "all_php_errors": [],
+    "cat2_active_expected_names": [
+        "Whey Gold Standard 5lbs",
+        "Creatine Monohydrate 300g",
+        "BCAA 2:1:1 400g"
+    ],
+    "cat2_filter_matched": true,
+    "search_whey_has_whey": true,
+    "name_whey_has_whey": true,
+    "search_lavie_excluded_when_name_whey": true,
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

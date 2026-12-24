@@ -1,0 +1,64 @@
+{
+    "tc_id": "TC-M1-RBAC-005",
+    "timestamp": "2026-12-24T05:01:01+01:00",
+    "role": "QA_M1_ROLE_VIEWONLY (view=1, add/edit/delete=0)",
+    "requests": {
+        "users_add_post": {
+            "status": 403,
+            "denied": true,
+            "body": "{\"success\":false,\"message\":\"B\\u1ea1n kh\\u00f4ng c\\u00f3 quy\\u1ec1n n\\u00e0y\"}"
+        },
+        "users_edit_post": {
+            "status": 403,
+            "denied": true,
+            "body": "{\"success\":false,\"message\":\"B\\u1ea1n kh\\u00f4ng c\\u00f3 quy\\u1ec1n n\\u00e0y\"}"
+        },
+        "users_delete_get": {
+            "status": 403,
+            "denied": true,
+            "body": "{\"success\":false,\"message\":\"B\\u1ea1n kh\\u00f4ng c\\u00f3 quy\\u1ec1n n\\u00e0y\"}"
+        },
+        "staff_add_post": {
+            "status": 403,
+            "denied": true,
+            "body": "{\"success\":false,\"message\":\"B\\u1ea1n kh\\u00f4ng c\\u00f3 quy\\u1ec1n n\\u00e0y\"}"
+        },
+        "staff_edit_post": {
+            "status": 403,
+            "denied": true,
+            "body": "{\"success\":false,\"message\":\"B\\u1ea1n kh\\u00f4ng c\\u00f3 quy\\u1ec1n n\\u00e0y\"}"
+        },
+        "staff_delete_get": {
+            "status": 403,
+            "denied": true,
+            "body": "{\"success\":false,\"message\":\"B\\u1ea1n kh\\u00f4ng c\\u00f3 quy\\u1ec1n n\\u00e0y\"}"
+        },
+        "trainers_add_post": {
+            "status": 403,
+            "denied": true,
+            "body": "{\"success\":false,\"message\":\"B\\u1ea1n kh\\u00f4ng c\\u00f3 quy\\u1ec1n n\\u00e0y\"}"
+        },
+        "trainers_edit_post": {
+            "status": 403,
+            "denied": true,
+            "body": "{\"success\":false,\"message\":\"B\\u1ea1n kh\\u00f4ng c\\u00f3 quy\\u1ec1n n\\u00e0y\"}"
+        },
+        "trainers_delete_post": {
+            "status": 403,
+            "denied": true,
+            "body": "{\"success\":false,\"message\":\"B\\u1ea1n kh\\u00f4ng c\\u00f3 quy\\u1ec1n n\\u00e0y\"}"
+        }
+    },
+    "db_counts_before": {
+        "users": 51,
+        "staff": 12,
+        "trainers": 6
+    },
+    "db_counts_after": {
+        "users": 51,
+        "staff": 12,
+        "trainers": 6
+    },
+    "db_unchanged": true,
+    "all_blocked_403": true
+}

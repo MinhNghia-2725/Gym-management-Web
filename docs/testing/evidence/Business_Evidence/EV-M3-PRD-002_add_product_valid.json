@@ -1,0 +1,23 @@
+{
+    "tc_id": "TC-M3-PRD-002",
+    "http_status": 200,
+    "response_snippet": "alert('Thêm sản phẩm thành công!');\n                window.location.href = '../products.php';",
+    "php_errors": [],
+    "db_row": {
+        "id": 23,
+        "category_id": 2,
+        "name": "QA_TV3_PRD_VALID",
+        "short_description": "Mo ta QA TV3",
+        "rating": "0.0",
+        "review": null,
+        "img": "product_1798037088_9588.png",
+        "unit": "hộp",
+        "stock_quantity": 0,
+        "selling_price": "500000.00",
+        "status": "active"
+    },
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

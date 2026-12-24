@@ -1,0 +1,42 @@
+{
+    "tc_id": "TC-M2-PROF-006",
+    "add1": {
+        "success": true,
+        "message": "Thêm địa chỉ mới thành công!"
+    },
+    "add2": {
+        "success": true,
+        "message": "Thêm địa chỉ mới thành công!"
+    },
+    "edit_a1": {
+        "success": true,
+        "message": "Cập nhật địa chỉ thành công!"
+    },
+    "set_default_a2": {
+        "success": true,
+        "message": "Đặt địa chỉ mặc định thành công!"
+    },
+    "a2_is_default_db": 1,
+    "delete_fk_linked_a2": {
+        "success": false,
+        "message": "Không thể xóa do địa chỉ này đã được sử dụng trong Đơn Hàng. Bạn vui lòng bấm Sửa thông tin thay vì xóa."
+    },
+    "idor_edit_b_response": {
+        "success": true,
+        "message": "Cập nhật địa chỉ thành công!"
+    },
+    "b_addr_after_idor_edit": "999 Đường B",
+    "idor_set_default_b": {
+        "success": false,
+        "message": "Địa chỉ không tồn tại!"
+    },
+    "idor_delete_b": {
+        "success": false,
+        "message": "Địa chỉ không tồn tại!"
+    },
+    "b_addr_still_exists": true,
+    "delete_unlinked_a1": {
+        "success": true,
+        "message": "Xóa địa chỉ thành công!"
+    }
+}

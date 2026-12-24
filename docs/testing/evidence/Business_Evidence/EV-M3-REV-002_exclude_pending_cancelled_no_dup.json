@@ -1,0 +1,20 @@
+{
+    "tc_id": "TC-M3-REV-002",
+    "seeded_orders": {
+        "delivered_2_items": 181,
+        "confirmed": 182,
+        "pending_3_items": 183,
+        "cancelled": 184
+    },
+    "expected_today_revenue_card": "2.000.000 đ",
+    "actual_today_revenue_card": "2.000.000 đ",
+    "all_info_boxes": {
+        "Doanh thu hôm nay": "2.000.000 đ",
+        "Doanh thu tháng này": "2.050.000 đ"
+    },
+    "exact_match_no_dup_no_pending_no_cancelled": true,
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:43:22 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

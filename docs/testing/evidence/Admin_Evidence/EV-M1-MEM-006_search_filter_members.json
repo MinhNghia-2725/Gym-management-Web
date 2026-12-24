@@ -1,0 +1,34 @@
+{
+    "tc_id": "TC-M1-MEM-006",
+    "timestamp": "2026-12-24T05:02:10+01:00",
+    "filter_name": {
+        "status": 200,
+        "in_tbody": true,
+        "php_err": false
+    },
+    "filter_email": {
+        "status": 200,
+        "in_tbody": true,
+        "php_err": false
+    },
+    "filter_phone": {
+        "status": 200,
+        "in_tbody": true,
+        "php_err": false
+    },
+    "filter_tier_1": {
+        "status": 200,
+        "in_tbody": true,
+        "php_err": false
+    },
+    "filter_inactive_match": {
+        "status": 200,
+        "in_tbody": true,
+        "php_err": false
+    },
+    "filter_active_nonmatch": {
+        "status": 200,
+        "in_tbody": false,
+        "php_err": false
+    }
+}

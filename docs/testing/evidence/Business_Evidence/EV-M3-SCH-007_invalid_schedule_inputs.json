@@ -1,0 +1,30 @@
+{
+    "tc_id": "TC-M3-SCH-007",
+    "cases": {
+        "member_id_0": {
+            "inserted": 0,
+            "flash": "[danger] Không thể thực hiện thao tác vì dữ liệu đang được sử dụng ở mục khác.",
+            "php_errors": []
+        },
+        "bad_time_order": {
+            "inserted": 0,
+            "flash": "[danger] Giờ kết thúc phải lớn hơn giờ bắt đầu.",
+            "php_errors": []
+        },
+        "bad_date_fmt": {
+            "inserted": 0,
+            "flash": "[danger] Thời gian bắt đầu hoặc kết thúc không hợp lệ.",
+            "php_errors": []
+        },
+        "empty_date": {
+            "inserted": 0,
+            "flash": "[danger] Thời gian bắt đầu hoặc kết thúc không hợp lệ.",
+            "php_errors": []
+        }
+    },
+    "note": "admin/training-schedules.php uses start/end time rather than duration field; negative/reversed range & invalid/empty dates & member_id=0 (FK blocked) all tested.",
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:41:47 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

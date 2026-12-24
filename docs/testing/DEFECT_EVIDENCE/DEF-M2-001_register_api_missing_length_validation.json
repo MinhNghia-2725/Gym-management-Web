@@ -1,0 +1,35 @@
+{
+    "tc_id": "TC-M2-REG-005",
+    "case1_api_short_pw_and_user": {
+        "input": {
+            "username": "ab",
+            "password_len": 5
+        },
+        "code": 200,
+        "json": {
+            "success": true,
+            "message": "Đăng ký thành công! Vui lòng đăng nhập."
+        }
+    },
+    "case1_db_inserted_record": {
+        "id": 69,
+        "username": "ab",
+        "role_id": 6,
+        "status": "active"
+    },
+    "case2_api_mismatch": {
+        "code": 200,
+        "json": {
+            "success": false,
+            "message": "Mật khẩu không khớp!",
+            "errors": {
+                "confirm_password": "Mật khẩu không khớp!"
+            }
+        }
+    },
+    "ui_checks": {
+        "has_pw_min_6_js_or_html": true,
+        "has_user_min_3_js_or_html": true,
+        "has_confirm_match_js": true
+    }
+}

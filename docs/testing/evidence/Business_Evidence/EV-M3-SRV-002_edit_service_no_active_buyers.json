@@ -1,0 +1,18 @@
+{
+    "tc_id": "TC-M3-SRV-002",
+    "service_id": 10,
+    "db_after": {
+        "id": 10,
+        "name": "QA_TV3_SRV_VIP_EDIT",
+        "img": "assets/uploads/services/sample_keep.jpg",
+        "type": "xoa bóp",
+        "price": "220000.00",
+        "description": "Updated desc",
+        "status": "không hoạt động"
+    },
+    "flash": "[success] Cập nhật dịch vụ thành công!",
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:38 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

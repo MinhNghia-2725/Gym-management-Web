@@ -1,0 +1,23 @@
+{
+    "tc_id": "TC-M2-REG-004",
+    "dup_username": {
+        "code": 200,
+        "json": {
+            "success": false,
+            "message": "Tên đăng nhập hoặc email đã tồn tại!",
+            "errors": {
+                "username": "Tên đăng nhập đã tồn tại!"
+            }
+        }
+    },
+    "dup_email": {
+        "code": 200,
+        "json": {
+            "success": false,
+            "message": "Tên đăng nhập hoặc email đã tồn tại!",
+            "errors": {
+                "email": "Email đã tồn tại!"
+            }
+        }
+    }
+}

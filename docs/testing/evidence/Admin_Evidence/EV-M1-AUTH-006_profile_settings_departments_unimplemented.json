@@ -1,0 +1,11 @@
+{
+    "tc_id": "TC-M1-AUTH-006",
+    "timestamp": "2026-12-24T05:01:01+01:00",
+    "dashboard_http_status": 200,
+    "header_profile_link_href": "#",
+    "header_settings_link_href": "#",
+    "admin_has_departments_crud_file": false,
+    "admin_has_settings_or_profile_file": false,
+    "admin_php_files_count": 54,
+    "conclusion": "Not implemented in source code: Profile and Settings links point to href=\"#\", and no dedicated settings/profile or departments CRUD page exists in admin/."
+}

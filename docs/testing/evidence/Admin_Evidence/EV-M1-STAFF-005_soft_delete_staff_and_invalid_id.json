@@ -1,0 +1,15 @@
+{
+    "tc_id": "TC-M1-STAFF-005",
+    "timestamp": "2026-12-24T05:02:11+01:00",
+    "valid_soft_delete": {
+        "status": 200,
+        "alert_msg": "Đã chuyển staff sang trạng thái không hoạt động!",
+        "db_staff_status_after": "inactive"
+    },
+    "nonexistent_id_999999": {
+        "status": 200,
+        "alert_msg": "Đã chuyển staff sang trạng thái không hoạt động!",
+        "has_php_error": false,
+        "note": "staff_management.php does not check existence/rowCount for id=999999 and still displays success alert."
+    }
+}

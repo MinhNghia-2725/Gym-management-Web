@@ -1,0 +1,24 @@
+{
+    "tc_id": "TC-M1-TRN-002",
+    "timestamp": "2026-12-24T05:02:11+01:00",
+    "edit_valid_with_users_id": {
+        "post_status": 302,
+        "flash": "&times; Cập nhật HLV thành công!",
+        "db_trainer_after": {
+            "id": 16,
+            "full_name": "QA HLV Test 01",
+            "img": null,
+            "type": "Tự do",
+            "specialization": "Boxing &amp; HIIT",
+            "experience": "5 năm",
+            "phone": "0904445566",
+            "status": "hoạt động"
+        }
+    },
+    "add_freelance_tu_do_without_users_id": {
+        "post_status": 302,
+        "flash": "&times; Vui lòng chọn tài khoản / email HLV.",
+        "created_in_db": false,
+        "ui_js_always_hides_and_disables_free_name_group": true
+    }
+}

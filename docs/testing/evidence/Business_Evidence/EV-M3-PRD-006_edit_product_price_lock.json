@@ -1,0 +1,19 @@
+{
+    "tc_id": "TC-M3-PRD-006",
+    "product_id": 23,
+    "submitted_selling_price": 650000,
+    "db_after": {
+        "name": "QA_TV3_PRD_VALID_EDITED",
+        "short_description": "Mo ta moi QA TV3",
+        "unit": "chai",
+        "selling_price": "500000.00",
+        "status": "active"
+    },
+    "name_desc_updated": true,
+    "selling_price_locked_at_backend": true,
+    "note": "UI marks selling_price readonly (\"Giá không thể chỉnh sửa tại form này.\") and backend line 92 preserves currentProduct.selling_price.",
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

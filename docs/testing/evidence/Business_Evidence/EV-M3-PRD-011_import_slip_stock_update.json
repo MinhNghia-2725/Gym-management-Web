@@ -1,0 +1,18 @@
+{
+    "tc_id": "TC-M3-PRD-011",
+    "product_id": 29,
+    "import_slip": {
+        "id": 20,
+        "status": "Đang chờ duyệt",
+        "st_idx": 2,
+        "total_amount": "3000000.00"
+    },
+    "stock_before_approve": 0,
+    "stock_after_first_approve": 15,
+    "stock_after_duplicate_approve": 15,
+    "duplicate_approve_response": "alert('Chỉ phiếu đang chờ duyệt mới được cập nhật trạng thái!');window.location='import-slips.php';",
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

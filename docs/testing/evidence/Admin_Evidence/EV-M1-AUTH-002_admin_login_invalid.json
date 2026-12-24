@@ -1,0 +1,33 @@
+{
+    "tc_id": "TC-M1-AUTH-002",
+    "timestamp": "2026-12-24T05:01:00+01:00",
+    "cases": {
+        "wrong_password": {
+            "post_status": 200,
+            "post_location": null,
+            "error_message_html": "Sai tên đăng nhập hoặc mật khẩu!",
+            "has_php_error": false,
+            "subsequent_dashboard_status": 302,
+            "subsequent_dashboard_location": "../admin/login.php"
+        },
+        "nonexistent_user": {
+            "post_status": 200,
+            "post_location": null,
+            "error_message_html": "Sai tên đăng nhập hoặc mật khẩu!",
+            "has_php_error": false,
+            "subsequent_dashboard_status": 302,
+            "subsequent_dashboard_location": "../admin/login.php"
+        },
+        "empty_both": {
+            "post_status": 200,
+            "post_location": null,
+            "error_message_html": "Sai tên đăng nhập hoặc mật khẩu!",
+            "has_php_error": false,
+            "subsequent_dashboard_status": 302,
+            "subsequent_dashboard_location": "../admin/login.php"
+        }
+    },
+    "login_attempts_before": 0,
+    "login_attempts_after": 0,
+    "login_attempts_delta": 0
+}

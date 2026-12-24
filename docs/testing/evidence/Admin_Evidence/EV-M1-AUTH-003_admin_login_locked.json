@@ -1,0 +1,14 @@
+{
+    "tc_id": "TC-M1-AUTH-003",
+    "timestamp": "2026-12-24T05:01:00+01:00",
+    "test_user": {
+        "username": "qa_m1_locked",
+        "role_id": 4,
+        "status": "locked"
+    },
+    "post_status": 200,
+    "post_location": null,
+    "error_message_html": "Tài khoản đã bị khóa. Vui lòng liên hệ quản trị viên.",
+    "dashboard_access_status": 302,
+    "dashboard_access_location": "../admin/login.php"
+}

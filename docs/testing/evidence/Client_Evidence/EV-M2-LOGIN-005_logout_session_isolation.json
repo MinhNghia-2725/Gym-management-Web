@@ -1,0 +1,28 @@
+{
+    "tc_id": "TC-M2-LOGIN-005",
+    "client_login_ok": true,
+    "client_remember_cookie_set": true,
+    "admin_login_http": {
+        "code": 302,
+        "location": "index.php"
+    },
+    "admin_dashboard_before_client_logout": {
+        "code": 200,
+        "location": null
+    },
+    "client_logout_response": {
+        "code": 302,
+        "location": "login.php?logout=success",
+        "set_cookie_redacted": [
+            "remember_token=[REDACTED]; expires=[REDACTED]; Max-Age=[REDACTED]; path=[REDACTED]"
+        ]
+    },
+    "client_profile_after_logout": {
+        "code": 302,
+        "location": "login.php"
+    },
+    "admin_dashboard_after_client_logout": {
+        "code": 200,
+        "location": null
+    }
+}

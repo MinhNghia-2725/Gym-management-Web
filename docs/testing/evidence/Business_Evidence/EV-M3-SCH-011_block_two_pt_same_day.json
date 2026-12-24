@@ -1,0 +1,17 @@
+{
+    "tc_id": "TC-M3-SCH-011",
+    "request": {
+        "trainer_id": 2,
+        "training_date": "2027-03-15T15:00"
+    },
+    "http_status": 200,
+    "response_json": {
+        "success": false,
+        "message": "Bạn chỉ được đặt 1 lịch PT trong mỗi ngày."
+    },
+    "db_inserted_count": 0,
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:41:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

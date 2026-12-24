@@ -1,0 +1,30 @@
+{
+    "tc_id": "TC-M1-RBAC-002",
+    "timestamp": "2026-12-24T05:01:01+01:00",
+    "add_role_response": {
+        "status": 302,
+        "location": "../roles.php",
+        "created_role_id": 26
+    },
+    "update_permissions_response": {
+        "status": 302,
+        "location": "../roles.php"
+    },
+    "db_role_action_permissions": [
+        {
+            "role_id": 26,
+            "permission_code": "MANAGE_MEMBERS",
+            "can_view": 1,
+            "can_add": 1,
+            "can_edit": 0,
+            "can_delete": 0
+        }
+    ],
+    "db_role_permissions_fallback": [
+        {
+            "role_id": 26,
+            "permission_id": 3,
+            "code": "MANAGE_MEMBERS"
+        }
+    ]
+}

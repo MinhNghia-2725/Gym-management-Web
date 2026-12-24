@@ -1,0 +1,32 @@
+{
+    "tc_id": "TC-M2-CART-001",
+    "add_prod_1": {
+        "success": true,
+        "message": "Đã thêm vào giỏ!",
+        "cart_count": 1
+    },
+    "add_svc_1": {
+        "success": true,
+        "message": "Đã thêm dịch vụ vào giỏ hàng!",
+        "cart_count": 2
+    },
+    "add_cls_1": {
+        "success": true,
+        "message": "Đã thêm lớp tập vào giỏ hàng!",
+        "cart_count": 3
+    },
+    "add_prod_2": {
+        "success": true,
+        "message": "Đã thêm vào giỏ!",
+        "cart_count": 4
+    },
+    "add_svc_2": {
+        "success": false,
+        "message": "Dịch vụ này đã có trong giỏ hàng."
+    },
+    "add_cls_2": {
+        "success": false,
+        "message": "Lớp tập này đã có trong giỏ hàng."
+    },
+    "db_prod_qty_after_2_adds": 2
+}

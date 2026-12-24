@@ -1,0 +1,21 @@
+{
+    "tc_id": "TC-M2-ORD-004",
+    "cancel_confirmed": {
+        "success": false,
+        "message": "Đơn hàng đã được xác nhận hoặc đang giao, không thể hủy vào lúc này!"
+    },
+    "cancel_delivered": {
+        "success": false,
+        "message": "Đơn hàng đã được xác nhận hoặc đang giao, không thể hủy vào lúc này!"
+    },
+    "cancel_cancelled": {
+        "success": false,
+        "message": "Đơn hàng đã được xác nhận hoặc đang giao, không thể hủy vào lúc này!"
+    },
+    "cancel_other_user_pending": {
+        "success": false,
+        "message": "Không tìm thấy đơn hàng hoặc bạn không có quyền hủy đơn này!"
+    },
+    "db_b_status_unchanged": true,
+    "db_conf_status_unchanged": true
+}

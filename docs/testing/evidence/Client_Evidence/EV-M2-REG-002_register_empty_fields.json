@@ -1,0 +1,24 @@
+{
+    "tc_id": "TC-M2-REG-002",
+    "api_http_code": 200,
+    "api_response": {
+        "success": false,
+        "message": "Vui lòng điền đầy đủ thông tin bắt buộc!",
+        "errors": {
+            "full_name": "Vui lòng nhập họ và tên.",
+            "email": "Vui lòng nhập email.",
+            "username": "Vui lòng nhập tên đăng nhập.",
+            "password": "Vui lòng nhập mật khẩu."
+        }
+    },
+    "db_users_before": 52,
+    "db_users_after": 52,
+    "ui_required_attrs": {
+        "full_name_required": true,
+        "email_required": true,
+        "phone_required": true,
+        "username_required": true,
+        "password_required": true,
+        "confirm_password_required": true
+    }
+}

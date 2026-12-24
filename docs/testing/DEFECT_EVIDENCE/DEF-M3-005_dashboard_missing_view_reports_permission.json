@@ -1,0 +1,11 @@
+{
+    "tc_id": "TC-M3-REV-006",
+    "actor": "qa_tv3_no_reports (only MANAGE_MEMBERS view)",
+    "http_status": 200,
+    "location": null,
+    "exposes_revenue_cards": true,
+    "verdict": "Fail",
+    "executed_at": "2026-12-23 15:42:42 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

@@ -1,0 +1,65 @@
+{
+  "tc_id": "TC-M1-DB-001",
+  "timestamp": "2026-12-24T04:56:28+01:00",
+  "sql_dump_table_count": 45,
+  "local_source_db_table_count": 46,
+  "tables_only_in_local_source": [
+    "face_profiles"
+  ],
+  "tables_only_in_sql_dump": [],
+  "code_schema_reference_audit": {
+    "table:face_profiles": {
+      "exists_in_sql_dump_test_db": false,
+      "exists_in_local_source_db": true,
+      "code_ref": "api/face/enroll.php, api/face/verify.php, admin/face-manage.php, ai-face-service/main.py"
+    },
+    "table:activity_logs": {
+      "exists_in_sql_dump_test_db": false,
+      "exists_in_local_source_db": false,
+      "code_ref": "includes/functions.php (logActivity)"
+    },
+    "table:permissions": {
+      "exists_in_sql_dump_test_db": false,
+      "exists_in_local_source_db": false,
+      "code_ref": "admin/process/update_permission.php (legacy expects permissions vs permission)"
+    },
+    "table:role_permission": {
+      "exists_in_sql_dump_test_db": false,
+      "exists_in_local_source_db": false,
+      "code_ref": "admin/process/update_permission.php (legacy expects role_permission/role_permisson vs role_permissions)"
+    },
+    "table:role_permisson": {
+      "exists_in_sql_dump_test_db": false,
+      "exists_in_local_source_db": false,
+      "code_ref": "admin/process/update_permission.php"
+    },
+    "col:trainers.users_id": {
+      "exists_in_sql_dump_test_db": false,
+      "exists_in_local_source_db": false,
+      "code_ref": "admin/trainers.php (checks hasTableColumn users_id; missing in SQL dump)"
+    },
+    "col:trainers.specialization": {
+      "exists_in_sql_dump_test_db": true,
+      "exists_in_local_source_db": true,
+      "code_ref": "admin/trainers.php (auto-ALTERs on page load; missing in SQL dump)"
+    },
+    "col:trainers.experience": {
+      "exists_in_sql_dump_test_db": true,
+      "exists_in_local_source_db": true,
+      "code_ref": "admin/trainers.php (auto-ALTERs on page load; missing in SQL dump)"
+    },
+    "col:members.birthdate": {
+      "exists_in_sql_dump_test_db": false,
+      "exists_in_local_source_db": false,
+      "code_ref": "client/ajax/get-profile.php:16"
+    },
+    "col:members.gender": {
+      "exists_in_sql_dump_test_db": false,
+      "exists_in_local_source_db": false,
+      "code_ref": "client/ajax/get-profile.php:16"
+    }
+  },
+  "defect_id": "DEF-M1-009",
+  "severity": "High",
+  "priority": "P1 - Urgent"
+}

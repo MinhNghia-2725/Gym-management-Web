@@ -1,0 +1,20 @@
+{
+    "tc_id": "TC-M3-PRD-007",
+    "product_A_no_tx": {
+        "id": 23,
+        "requested_unit": "gói",
+        "unit_after": "gói"
+    },
+    "product_B_has_tx": {
+        "id": 1,
+        "orig_unit": "hộp",
+        "requested_unit": "chai",
+        "unit_after": "hộp",
+        "ui_disabled": true,
+        "redirect": "../product_edit.php?id=1"
+    },
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

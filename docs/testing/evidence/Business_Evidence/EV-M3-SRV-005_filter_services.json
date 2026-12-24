@@ -1,0 +1,15 @@
+{
+    "tc_id": "TC-M3-SRV-005",
+    "query": {
+        "name": "QA_TV3_SRV_F",
+        "type": "thư giãn",
+        "status": "hoạt động"
+    },
+    "has_F1": true,
+    "excludes_F2_wrong_type": true,
+    "excludes_F3_inactive": true,
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:38 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

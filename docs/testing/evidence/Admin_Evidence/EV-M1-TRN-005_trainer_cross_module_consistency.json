@@ -1,0 +1,24 @@
+{
+    "tc_id": "TC-M1-TRN-005",
+    "timestamp": "2026-12-24T05:02:11+01:00",
+    "active_trainer_name": "QA HLV Referenced B",
+    "inactive_trainer_name": "QA HLV Inactive C",
+    "admin_classes_php": {
+        "status": 200,
+        "shows_active_B": true,
+        "shows_inactive_C": false
+    },
+    "admin_training_schedules_php": {
+        "status": 200,
+        "shows_active_B": true,
+        "shows_inactive_C": false
+    },
+    "client_pt_booking_php": {
+        "client_login_resp": "{\"success\":true,\"message\":\"\\u0110\\u0103ng nh\\u1eadp th\\u00e0nh c\\u00f4ng!\",\"redirect\":\"index.php\"}",
+        "status": 200,
+        "shows_active_B": true,
+        "shows_inactive_C": false
+    },
+    "orphan_trainer_refs_in_class_schedules": [],
+    "orphan_trainer_refs_in_training_schedules": []
+}

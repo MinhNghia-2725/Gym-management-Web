@@ -1,0 +1,39 @@
+{
+    "tc_id": "TC-M1-USER-002",
+    "timestamp": "2026-12-24T05:02:04+01:00",
+    "cases": {
+        "empty_username": {
+            "post_status": 302,
+            "post_location": "../users.php#addUserModal",
+            "rejected_to_modal": true,
+            "users_page_has_invalid_feedback": true
+        },
+        "invalid_email": {
+            "post_status": 302,
+            "post_location": "../users.php#addUserModal",
+            "rejected_to_modal": true,
+            "users_page_has_invalid_feedback": true
+        },
+        "invalid_phone": {
+            "post_status": 302,
+            "post_location": "../users.php#addUserModal",
+            "rejected_to_modal": true,
+            "users_page_has_invalid_feedback": true
+        },
+        "dup_username": {
+            "post_status": 302,
+            "post_location": "../users.php#addUserModal",
+            "rejected_to_modal": true,
+            "users_page_has_invalid_feedback": true
+        },
+        "dup_email": {
+            "post_status": 302,
+            "post_location": "../users.php#addUserModal",
+            "rejected_to_modal": true,
+            "users_page_has_invalid_feedback": true
+        }
+    },
+    "users_count_before": 47,
+    "users_count_after": 47,
+    "delta": 0
+}

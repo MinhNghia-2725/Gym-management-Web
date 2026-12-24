@@ -1,0 +1,36 @@
+{
+    "tc_id": "TC-M3-REV-004",
+    "http_status": 200,
+    "php_errors": [],
+    "cards": {
+        "Hội viên đang hoạt động": "26",
+        "Gói tập còn hiệu lực": "5",
+        "Đơn hàng chờ xử lý": "0",
+        "Thiết bị cần bảo trì": "3"
+    },
+    "chart_revenue": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+    ],
+    "all_12_months_zero": true,
+    "verdict": "Pass",
+    "restore_check": {
+        "rc": 0,
+        "orders": "144 -> 144",
+        "order_items": "160 -> 160",
+        "promotion_usage": "66 -> 66"
+    },
+    "executed_at": "2026-12-23 15:43:11 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

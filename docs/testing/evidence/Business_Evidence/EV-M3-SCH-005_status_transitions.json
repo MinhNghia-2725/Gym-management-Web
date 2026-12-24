@@ -1,0 +1,17 @@
+{
+    "tc_id": "TC-M3-SCH-005",
+    "backward_test": {
+        "from": "completed",
+        "requested": "pending",
+        "after": "completed",
+        "flash": "[danger] Chỉ được cập nhật trạng thái theo chiều xuôi."
+    },
+    "forward_test": {
+        "pending_to_confirmed": "confirmed",
+        "confirmed_to_completed": "completed"
+    },
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:41:47 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

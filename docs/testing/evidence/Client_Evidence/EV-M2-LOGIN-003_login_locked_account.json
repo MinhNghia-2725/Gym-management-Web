@@ -1,0 +1,15 @@
+{
+    "tc_id": "TC-M2-LOGIN-003",
+    "db_user_status": "locked",
+    "login_response": {
+        "code": 200,
+        "json": {
+            "success": false,
+            "message": "Tài khoản của bạn đã bị khóa hoặc chưa kích hoạt!"
+        }
+    },
+    "profile_after_attempt": {
+        "code": 302,
+        "location": "login.php"
+    }
+}

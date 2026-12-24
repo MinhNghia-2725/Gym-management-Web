@@ -1,0 +1,21 @@
+{
+    "tc_id": "TC-M2-PAY-002",
+    "checkout_free_shipping_no_addr": true,
+    "checkout_location": "invoice.php?order_id=159",
+    "db_order": {
+        "id": 159,
+        "address_id": null,
+        "total_amount": "500000.00",
+        "payment_method": "cash",
+        "status": "pending"
+    },
+    "expected_total": 500000,
+    "db_member_package": {
+        "package_id": 1,
+        "start_date": "2026-12-21",
+        "end_date": "2027-01-21",
+        "status": "active"
+    },
+    "expected_duration_months": 1,
+    "business_note": "member_packages created immediately with status=active while order is still pending."
+}

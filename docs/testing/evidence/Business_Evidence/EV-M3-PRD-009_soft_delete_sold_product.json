@@ -1,0 +1,11 @@
+{
+    "tc_id": "TC-M3-PRD-009",
+    "product_id": 28,
+    "status_after_delete": "inactive",
+    "hidden_on_client_products": true,
+    "response_snippet": "alert(' SẢN PHẨM ĐÃ ĐƯỢC BÁN RA!\\n\\n Sản phẩm: QA_TV3_PRD_SOLD\\n Đã ẨN khỏi trang web\\n Khách hàng không thể xem được nữa\\n\\n Sản phẩm vẫn lưu trong hệ thống để tra cứu lịch sử đơn hàng.');\n                    window.location.href='../products.php';",
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

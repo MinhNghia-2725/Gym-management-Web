@@ -1,0 +1,13 @@
+{
+  "tc_id": "TC-M1-MEM-004",
+  "timestamp": "2026-12-24T05:02:05+01:00",
+  "user_status_in_db": "locked",
+  "member_status_before": "inactive",
+  "post_attempted_status": "active",
+  "post_status": 200,
+  "alert_msg": "Cập nhật hội viên thành công! &times;",
+  "member_status_after": "active",
+  "defect_id": "DEF-M1-003",
+  "severity": "High",
+  "priority": "P2 - High"
+}

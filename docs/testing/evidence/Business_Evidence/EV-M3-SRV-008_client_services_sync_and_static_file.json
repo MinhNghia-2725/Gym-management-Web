@@ -1,0 +1,18 @@
+{
+    "tc_id": "TC-M3-SRV-008",
+    "guest_http": 200,
+    "guest_php_errors": [],
+    "login_php_errors": [],
+    "shows_active_F1": true,
+    "hides_inactive_F3": true,
+    "static_admin_member_services_php": {
+        "http_status": 200,
+        "php_errors": [],
+        "exists": true,
+        "size_bytes": 3063
+    },
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:39 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

@@ -1,0 +1,25 @@
+{
+    "tc_id": "TC-M3-INT-002",
+    "register_full_class_B": {
+        "success": false,
+        "message": "Lớp tập đã đầy."
+    },
+    "register_conflict_class_C": {
+        "success": false,
+        "message": "Bạn đã đăng ký lớp trùng lịch với \"QA_TV3_INT_CLASS_A\"."
+    },
+    "cancel_class_A": {
+        "success": true,
+        "message": "Hủy đăng ký lớp tập thành công."
+    },
+    "after_cancel": {
+        "registration_status": "cancelled",
+        "enrolled_count": 0,
+        "member_training_schedule_status": "huỷ",
+        "cart_items_remaining": 0
+    },
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:45:59 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}

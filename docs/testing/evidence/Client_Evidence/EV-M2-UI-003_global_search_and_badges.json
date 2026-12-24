@@ -1,0 +1,55 @@
+{
+    "tc_id": "TC-M2-UI-003",
+    "db_cart_rows": 1,
+    "db_cart_qty_sum": 1,
+    "db_unread_notifications": 1,
+    "cart_badge_rendered": "1",
+    "notification_badge_rendered": "1",
+    "cart_badge_context": [
+        "cart-badge\" style=\"position: absolute; top: -8px; right: -12px; background: #f36100; color: white; border-radius: 50%; width: 18px; height: 18px; font-size: 10px; display: flex; align-items: center; justify-con",
+        "cart-badge\" style=\"position: absolute; top: -8px; right: -8px; background: #f36100; color: white; border-radius: 50%; width: 18px; height: 18px; font-size: 10px; display: flex; align-items: center; justify-cont",
+        "cart-badge');",
+        "cart-badge';"
+    ],
+    "notif_badge_context": [
+        "notification-badge\" style=\"position: absolute; top: -8px; right: -12px; background: #f36100; color: white; border-radius: 50%; min-width: 18px; height: 18px; padding: 0 4px; font-size: 10px; display: flex; align-items:",
+        "notification-badge\" style=\"position: absolute; top: -8px; right: -8px; background: #f36100; color: white; border-radius: 50%; min-width: 18px; height: 18px; padding: 0 4px; font-size: 10px; display: flex; align-items: ",
+        "notification-badge, .mobile-notification-badge');"
+    ],
+    "global_search_whey": {
+        "http_code": 200,
+        "json": {
+            "results": [
+                {
+                    "group": "Sản phẩm",
+                    "icon": "fa-shopping-bag",
+                    "name": "Combo Whey + Creatine",
+                    "sub": "2.100.000 VNĐ",
+                    "url": "product-detail.php?id=16"
+                },
+                {
+                    "group": "Sản phẩm",
+                    "icon": "fa-shopping-bag",
+                    "name": "Whey Dymatize Elite 5lbs",
+                    "sub": "1.950.000 VNĐ",
+                    "url": "product-detail.php?id=17"
+                },
+                {
+                    "group": "Sản phẩm",
+                    "icon": "fa-shopping-bag",
+                    "name": "Whey Gold Standard 5lbs",
+                    "sub": "1.850.500 VNĐ",
+                    "url": "product-detail.php?id=1"
+                }
+            ]
+        },
+        "body_preview": null
+    },
+    "global_search_not_found": {
+        "http_code": 200,
+        "json": {
+            "results": []
+        },
+        "body_preview": null
+    }
+}

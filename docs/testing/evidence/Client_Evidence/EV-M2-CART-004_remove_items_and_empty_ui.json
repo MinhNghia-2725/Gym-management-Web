@@ -1,0 +1,24 @@
+{
+    "tc_id": "TC-M2-CART-004",
+    "rm_pkg": {
+        "success": true,
+        "message": "Đã xóa gói tập khỏi giỏ hàng!",
+        "cart_count": 2,
+        "cart_total": 150000
+    },
+    "rm_svc": {
+        "success": true,
+        "message": "Đã xóa dịch vụ khỏi giỏ hàng!",
+        "cart_count": 1,
+        "cart_total": 50000
+    },
+    "rm_cls": {
+        "success": true,
+        "message": "Đã xóa lớp tập khỏi giỏ hàng!",
+        "cart_count": 0,
+        "cart_total": 0
+    },
+    "remaining_items_db": 0,
+    "empty_message_shown": true,
+    "checkout_btn_disabled": true
+}

@@ -1,0 +1,26 @@
+{
+    "tc_id": "TC-M2-PROF-004",
+    "api_json": {
+        "success": true,
+        "message": "Cập nhật thông tin thành công!",
+        "avatar_url": "..\/assets\/uploads\/avatars\/avatar_73_1797830146.png"
+    },
+    "user_a_after": {
+        "username": "qa_prof_a",
+        "email": "qa_prof_a@example.test"
+    },
+    "user_a_unchanged": true,
+    "user_b_before": {
+        "username": "qa_prof_b",
+        "email": "qa_prof_b@example.test",
+        "phone": "0903334446",
+        "full_name": "QA Prof B"
+    },
+    "user_b_after": {
+        "username": "qa_prof_b",
+        "email": "qa_prof_b@example.test",
+        "phone": "0903334446",
+        "full_name": "QA Prof B"
+    },
+    "user_b_unchanged": true
+}

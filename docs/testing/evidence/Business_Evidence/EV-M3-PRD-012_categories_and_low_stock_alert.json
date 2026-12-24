@@ -1,0 +1,20 @@
+{
+    "tc_id": "TC-M3-PRD-012",
+    "category_created": {
+        "id": 24,
+        "name": "QA_TV3_CAT_TEST",
+        "status": "active"
+    },
+    "category_edited": {
+        "name": "QA_TV3_CAT_TEST_EDIT",
+        "status": "active"
+    },
+    "category_status_after_deactivate": "inactive",
+    "low_stock_sql_before": 3,
+    "low_stock_sql_after": 4,
+    "dashboard_shows_low_stock_count": true,
+    "verdict": "Pass",
+    "executed_at": "2026-12-23 15:44:48 +01:00",
+    "test_db": "gym_management_test",
+    "server_url": "http://127.0.0.1:8089"
+}
